@@ -1,0 +1,1996 @@
+--- SLIDE 1 ---
+Larutan
+penyangga
+Febri
+Saputri
+NOTES: 36
+
+--- SLIDE 2 ---
+Contoh
+larutan
+penyangga
+adalah
+air
+laut
+.
+Apabila
+0,1 mL
+larutan
+HCl 1 M
+ditambahkan
+dalam
+1 liter air suling, pH
+nya
+akan
+berubah
+dari
+7
+menjadi
+4.
+Bila
+HCl yang
+sama
+banyak
+ditambahkan
+dalam
+satu
+liter air
+laut
+,
+perubahan
+pH
+nya
+jauh
+lebih
+kecil
+,
+yaitu
+dari
+8,2
+menjadi
+7,6.
+
+--- SLIDE 3 ---
+Apa
+itu
+larutan
+Penyangga
+/ Buffer Solution?
+Larutan
+seperti
+air
+laut
+,
+adalah
+larutan
+yang
+dapat
+mempertahankan
+pH
+tertentu
+meskipun
+ditambahkan
+sedikit
+asam
+atau
+basa
+, yang
+disebut
+dengan
+larutan
+penyangga
+/
+larutan
+buffer/
+dapar
+
+--- SLIDE 4 ---
+Tujuan
+pembelajaran
+01.
+Menjelaskan
+konsep
+(
+definisi
+dan
+sifat
+)
+larutan
+penyangga
+02.
+Menganalisis
+komponen
+larutan
+penyangga
+Menganalisis
+prinsip
+kerja
+larutan
+penyangga
+berdasarkan
+prinsip
+kesetimbangan
+03.
+Menghitung
+pH dan pOH
+larutan
+penyangga
+04.
+
+--- SLIDE 5 ---
+Komponen
+Larutan
+Penyangga
+Dapat
+berupa
+Komponennya
+:
+Komponennya
+:
+
+--- SLIDE 6 ---
+Cara
+membuat
+Buffer
+Asam
+
+--- SLIDE 7 ---
+Cara
+membuat
+Buffer
+Basa
+
+--- SLIDE 8 ---
+Latihan
+Soal
+Periksa
+apakah
+campuran
+berikut
+bersifat
+penyangga
+atau
+tidak
+. Jika
+ya
+,
+tuliskan
+komponen
+penyangganya
+.
+50 mL
+larutan
+CH
+3
+COOH 0,1 M + 50 mL
+larutan
+Ca(CH
+3
+COO)
+2
+0,1 M
+50 mL
+larutan
+CH
+3
+COOH 0,2 M + 50 mL
+larutan
+NaOH 0,1 M
+50 mL
+larutan
+CH
+3
+COOH 0,1 M + 50 mL
+larutan
+NaOH 0,1 M
+50 mL
+larutan
+CH
+3
+COOH 0,1 M + 50 mL
+larutan
+NaOH 0,2 M
+50 mL
+larutan
+NH
+3
+0,2 M + 50 mL
+larutan
+HCl 0,1 M
+50 mL
+larutan
+H
+3
+PO
+4
+0,1 M + 50 mL
+larutan
+NaOH 0,1 M
+50 mL
+larutan
+H
+2
+CO
+3
+0,05 M + 50 mL
+larutan
+NaHCO
+3
+0,1 M
+50 mL
+larutan
+NH
+3
+0,2 M + 25 mL
+larutan
+H
+2
+SO
+4
+0,1 M
+50 mL
+larutan
+HCl 0,1 M + 25 mL
+larutan
+NaOH 0,1 M
+50 mL
+larutan
+CH
+3
+COOH 0,1 M + 25 mL
+larutan
+KOH 0,1 M
+
+--- SLIDE 9 ---
+EVALUASI 1
+Pernyataan
+berikut
+ini
+yang paling
+tepat
+tentang
+larutan
+penyangga
+adalah
+....
+pH
+larutan
+penyangga
+tidak
+akan
+berubah
+larutan
+penyangga
+dapat
+dibuat
+dari
+asam
+lemah
+dengan
+garam
+apa
+saja
+larutan
+penyangga
+berfungsi
+untuk
+mempertahankan
+harga
+pH agar
+selalu
+lebih
+dari
+7
+pH
+larutan
+penyangga
+relatif
+tidak
+berubah
+pada
+penambahan
+sedikit
+asam
+atau
+basa
+bila
+ke
+dalam
+larutan
+penyangga
+ditambahkan
+asam
+atau
+basa
+sebanyak
+apa
+pun,
+maka
+pH-
+nya
+selalu
+tetap
+
+--- SLIDE 10 ---
+EVALUASI-2
+Terdapat
+beberapa
+larutan
+berikut
+.
+25 mL
+larutan
+HCN 0,5 M
+25 mL
+larutan
+NH
+4
+OH 0,3 M
+25 mL
+larutan
+CH
+3
+COOH 0,2 M
+25 mL
+larutan
+NaOH 0,5 M
+25 mL
+larutan
+HCl 0,2 M
+Pasangan
+senyawa
+yang
+dapat
+membentuk
+larutan
+penyangga
+adalah
+….
+
+--- SLIDE 11 ---
+EVALUASI-3
+
+--- SLIDE 12 ---
+EVALUASI-4
+Dalam
+pembuatan
+larutan
+penyangga
+anilin
+-HCl,
+manakah
+faktor
+berikut
+yang
+MEMENGARUHI
+kapasitas
+penyangga
+?
+Konsentrasi
+awal
+anilin
+Jenis
+wadah
+yang
+digunakan
+untuk
+bereaksi
+Volume total
+larutan
+penyangga
+Suhu
+lingkungan
+saat
+pencampuran
+pH target yang
+diinginkan
+Jenis
+indikator
+pH yang
+digunakan
+
+--- SLIDE 13 ---
+Komponen
+penyangga
+pada air
+liur
+:
+H
+2
+PO
+4
+-
+dan HPO
+4
+2-
+Kesetimbangan
+larutan
+penyangga
+dalam
+air
+liur
+:
+
+--- SLIDE 14 ---
+Pengontrol
+pH Darah
+Darah
+manusia
+dalam
+keadaan
+normal
+mempunyai
+pH relative
+tetap
+pada = 7,35 – 7,45, yang
+dipertahankan
+oleh
+tiga
+sistem
+buffer,
+yaitu
+buffer
+karbonat
+, hemoglobin, dan
+oksihemoglobin
+,
+sedangkan
+dalam
+sel
+(INTRA SEL)
+terdapat
+buffer
+fosfat
+(
+Syukri
+,
+1999: 422-423).
+Meskipun
+setiap
+saat
+darah
+kemasukan
+berbagai
+zat
+yang
+bersifat
+asam
+maupun
+basa
+,
+tetapi
+pengaruhnya
+terhadap
+perubahan
+pH DAPAT DINETRALISIR.
+Fungsi
+Larutan
+Penyangga
+
+--- SLIDE 15 ---
+Perbandingan
+konsentrasi
+ion
+:
+yang
+diperlukan
+untuk
+menjadikan
+pH = 7,4
+adalah
+20:1.
+Jumlah
+ion
+yang relative
+jauh
+lebih
+banyak
+itu
+karena
+hasil
+metabolisme
+yang
+diterima
+darah
+lebih
+banyak
+yang
+bersifat
+asam
+.
+Selain
+itu
+dapat
+terjadi
+karena
+adanya
+kesetimbangan
+gas
+yang
+terlarut
+dalam
+darah
+dengan
+,
+serta
+kesetimbangan
+kelarutan
+dari
+paru-paru
+. Jadi,
+jika
+di
+dalam
+darah
+banyak
+terlarut
+,
+darah
+akan
+segera
+melepaskan
+gas
+ke
+dalam
+paru-paru
+.
+(g) +
+(l)
+……..(1)
+Jika
+metabolisme
+tubuh
+meningkat
+(
+misalnya
+akibat
+olahraga
+atau
+ketakutan
+), proses
+metabolisme
+dalam
+jaringan
+terus-menerus
+membebaskan
+asam-asam
+seperti
+asam
+laktat
+,
+asam
+fosfat
+, dan
+asam
+sulfat
+.
+Ketika
+asam-asam
+tersebut
+memasuki
+pembuluh
+darah
+maka
+ion
+akan
+mengikat
+basa
+konjugasi
+(
+m
+(
+aq
+) +
+(
+aq
+)
+(
+aq
+) ….. (1)
+Tingginya
+kadar
+mengakibatkan
+turunnya
+nilai
+pH.
+Untuk
+menjaga
+agar
+penurunan
+pH
+tidak
+besar
+,
+maka
+akan
+segera
+terurai
+membentuk
+.
+(
+aq
+)
+(g) +
+(l) ……..(2)
+Akibatnya
+,
+pernapasan
+berlangsung
+lebih
+cepat
+/
+meningkat
+agar
+darah
+dapat
+mengeluarkan
+kelebihan
+ke
+dalam
+paru-paru
+dengan
+cepat
+.
+Apabila
+darah
+menerima
+zat
+yang
+bersifat
+basa
+,
+maka
+ion
+akan
+diikat
+oleh
+yang
+selanjutnya
+akan
+berubah
+menjadi
+ion
+.
+(
+aq
+) +
+(
+aq
+)
+(
+aq
+) + +
+(l) ….. (1)
+Untuk
+mempertahankan
+perbandingan
+/
+tetap
+20: 1,
+diperlukan
+gas
+dari
+paru-paru
+yang
+harus
+dimasukkan
+dan
+larut
+ke
+dalam
+darah
+untuk
+menggantikan
+. Hal
+ini
+engakibatkan
+pernapasan
+jg
+berlangsung
+lebih
+cepat
+.
+
+--- SLIDE 16 ---
+Apabila
+mekanisme
+pengaturan
+pH
+dalam
+tubuh
+gagal
+,
+seperti
+dapat
+terjadi
+selama
+sakit
+,
+sehingga
+pH
+darah
+turun
+ke
+bawah
+7,0
+atau
+naik
+ke
+atas
+7,8,
+dapat
+terjadi
+kerusakan
+pada organ
+tubuh
+atau
+bahkan
+kematian
+.
+Faktor-faktor
+yang
+dapat
+menyebabkan
+keadaan
+Asidosis
+(
+penurunan
+pH)
+adalah
+penyakit
+jantung
+,
+penyakit
+ginjal
+, diabetes
+melitus
+(
+penyakit
+gula),
+diare
+yang
+terus
+menerus
+,
+atau
+makanan
+berkadar
+protein
+tinggi
+selama
+jangka
+waktu
+lama.
+Keadaan
+asidosis
+sementara
+dapat
+terjadi
+karena
+olahraga
+intensif
+yang
+dilakukan
+terlalu
+lama.
+Keadaan
+Alkalosis (
+peningkatan
+pH
+darah
+)
+dapat
+terjadi
+sebagai
+akibat
+muntah
+yang
+hebat
+,
+hiperventilasi
+(
+bernapas
+terlalu
+berlebihan
+),
+kadang-kadang
+karena
+cemas
+,
+histeris
+,
+atau
+berada
+di
+ketinggian
+.
+Suatu
+penelitian
+yang
+dilakukan
+terhadap
+para
+pendaki
+gunung
+yang
+mencapai
+puncak
+gunung
+Everest (8.848 m)
+tanpa
+oksigen
+tambahan
+menunjukkan
+pH
+darah
+mereka
+berada
+di
+antara
+7,7 – 7,8.
+Hiperventilasi
+diperlukan
+untuk
+mengatasi
+tekanan
+oksigen
+yang
+amat
+rendah
+(
+kira-kira
+43 mmHg) di
+tempat
+setinggi
+itu
+.
+Hiperventilasi
+akan
+menurunkan
+kadar
+karbondioksida
+dalam
+darah
+,
+sehingga
+pH
+darah
+naik (alkalosis
+respiratori
+).
+
+--- SLIDE 17 ---
+Mengapa
+larutan
+penyangga
+dalam
+tubuh
+sangat
+penting
+?
+Agar
+enzim
+dapat
+bekerja
+optimal
+Tekanan
+osmotic (
+kesetimbangan
+asam
+basa
+di
+dalam
+tubuh
+)
+tetap
+seimbang
+pH
+cairan
+lambung
+sekitar
+1,5. Pada orang yang
+muntah
+hebat
+,
+kadar
+ion
+klorida
+dalam
+darah
+akan
+turun
+,
+sehingga
+ginjal
+akan
+menahan
+keluarnya
+ion
+bikarbonat
+untuk
+kompensasi
+sebagai
+akibatnya
+pH
+darah
+naik (alkalosis metabolic/
+hipokloremik
+).
+
+--- SLIDE 18 ---
+3 SISTEM PENYANGGA DALAM TUBUH
+SISTEM PENYANGGA FOSFAT
+Cairan
+tubuh
+baik
+cairan
+intrasel
+maupun
+cairan
+luar
+sel
+merupakan
+larutan
+penyangga
+.
+Sitem
+penyangga
+yang
+utama
+dalam
+cairan
+INTRASEL
+adalah
+pasangan
+dihidrogenfosfat-monohidrogenfosfat
+(
+)
+sistem
+ini
+bereaksi
+dengan
+asam
+dan
+basa
+sebagai
+berikut
+:
+(
+aq
+) +
+(
+aq
+)
+(
+aq
+) …. (1)
+(
+aq
+) +
+(
+aq
+)
+(
+aq
+) +
+(l)…. (2)
+SISTEM PENYANGGA KARBONAT
+Adapun
+sistem
+penyangga
+utama
+dalam
+cairan
+luar
+sel
+/EKSTRASEL (
+darah
+)
+adalah
+pasangan
+asam
+karbonat-bikarbonat
+(
+-
+).
+Jika pada proses metabolism
+sel
+menghasilkan
+senyawa
+asam
+aatau
+basa
+,
+sistem
+ini
+bereaksi
+dengan
+asam
+dan
+basa
+tersebut
+sebagai
+berikut
+:
+(
+aq
+) +
+(
+aq
+)
+(
+aq
+) +
+(l) …. (3)
+(
+aq
+) +
+(
+aq
+)
+(
+aq
+) ….. (4)
+Sistem
+penyangga
+di
+atas
+menjaga
+pH
+darah
+hampir
+konstan
+,
+yaitu
+sekitar
+7,4.
+3. SISTEM PENYANGGA ASAM AMINO
+Asam
+amino
+mengandung
+gugus
+yang
+bersifat
+asam
+dan
+gugus
+yang
+bersifat
+basa
+.
+Kelebihan
+ion
+akan
+diikat
+oleh
+gugus
+yang
+bersifat
+basa
+,
+serta
+kelebihan
+ion
+akan
+diikat
+oleh
+ujung
+yang
+bersifat
+asam
+.
+Dengan
+demikian
+,
+larutan
+yang
+mengandung
+asam
+amino
+akan
+memiliki
+pH
+relatif
+tetap
+.
+
+--- SLIDE 19 ---
+EVALUASI-5
+Berdasarkan
+wacana
+tentang
+larutan
+penyangga
+,
+manakah
+pernyataan
+yang BENAR
+mengenai
+karakteristik
+dan
+komposisi
+buffer?
+Buffer
+terdiri
+dari
+asam
+lemah
+dan
+basa
+konjugatnya
+.
+Buffer
+dapat
+mempertahankan
+pH
+terhadap
+penambahan
+sedikit
+asam
+/
+basa
+.
+Darah
+manusia
+memiliki
+sistem
+buffer
+untuk
+mempertahankan
+pH ~7,4.
+Semua
+larutan
+dapat
+berfungsi
+sebagai
+buffer.
+Buffer
+asam
+asetat-asetat
+memiliki
+pKa
+= 4,74 (Ka
+
+--- SLIDE 20 ---
+EVALUASI-6
+Penyangga yang
+bekerja
+untuk
+menjaga
+cairan
+intrasel
+adalah
+…
+
+--- SLIDE 21 ---
+EVALUASI-8
+Air
+ludah
+pada
+mulut
+manusia
+memiliki
+fungsi
+sebagai
+….
+Menjaga
+email
+gigi
+Mengurangi
+kelembaban
+mulut
+Mengubah
+nilai
+pH
+mulut
+di
+atas
+6,8
+Menetralisisr
+sifat
+basa
+dalam
+mulut
+Larutan
+penyangga
+yang
+menjaga
+pH
+mulut
+6,8
+
+--- SLIDE 22 ---
+Cara
+Kerja
+Larutan
+Penyangga
+
+--- SLIDE 23 ---
+Cara
+Kerja
+Larutan
+Penyangga
+
+--- SLIDE 24 ---
+PR
+Larutan
+yang
+mengandung
+H
+2
+CO
+3
+dan NaHCO
+3
+Larutan yang
+mengandung
+H
+2
+P
+dan Na
+2
+HPO
+4
+Larutan
+yang
+mengandung
+NH
+4
+Cl
+dan NH
+3
+Jelaskan
+cara
+kerja
+dari
+larutan
+penyangga
+berikut
+(
+jelaskan
+bagaimana
+larutan
+berikut
+mempertahankan
+pH-
+nya
+)
+
+--- SLIDE 25 ---
+Mampu
+mempertahankan
+pH
+walaupun
+ditambah
+sedikit
+asam
+kuat
+maupun
+basa
+kuat
+Pengenceran
+pada
+larutan
+penyangga
+,
+tidak
+akan
+merubah
+pH
+Nilai pH
+hanya
+dipengaruhi
+oleh mol
+asam
+/
+basa
+lemah
+dan
+basa
+/
+asam
+konjugasinya
+Paling
+efisien
+jika
+mol
+asam
+/
+basa
+lemah
+dengan
+basa
+/
+asam
+konjugasinya
+sama
+banyak
+Pada
+suhu
+yang
+tetap
+,
+nilai
+Ka
+selalu
+tetap
+Sifat-
+sifat
+larutan
+Penyangga
+
+--- SLIDE 26 ---
+Soal
+Latihan
+penentuan
+pH
+Penyangga
+Asam
+Hitunglah
+pH
+larutan
+yang
+dibuat
+dengan
+mencampurkan
+50 mL
+larutan
+CH
+3
+COOH 0,1 M
+dengan
+50 mL
+larutan
+NaCH
+3
+COO 0,2 M
+(Ka CH
+3
+COOH = 1
+10
+-5
+)!
+Sebanyak
+100 mL
+larutan
+HCOOH 0,2 M
+dicampur
+dengan
+150 mL
+larutan
+NaOH 0,1 M.
+(Ka HCOOH = 1,8
+10
+-4
+)
+.
+Tentukan
+pH
+campuran
+larutan
+tersebut
+!
+
+--- SLIDE 27 ---
+Soal
+Latihan
+penentuan
+pH
+Penyangga
+Basa
+Hitunglah
+pH
+larutan
+yang
+dibuat
+dengan
+mencampurkan
+50 mL
+larutan
+NH
+3
+0,1 M dan 50 mL
+larutan
+NH
+4
+Cl 0,2 M (
+Kb
+NH
+3
+= 1
+10
+-5
+)!
+Sebanyak
+50 mL
+larutan
+NH
+3
+0,2 M
+dicampur
+dengan
+50 mL
+larutan
+HCl 0,15 M.
+Tentukan
+pH
+campuran
+larutan
+tersebut
+! (
+Kb
+NH
+3
+= 1
+10
+-5
+)
+
+--- SLIDE 28 ---
+Kapasitas
+Buffer
+Kapasitas buffer
+(buffer capacity)
+didefinisikan
+sebagai
+jumlah
+mol
+asam
+atau
+basa
+kuat
+yang
+dapat
+ditambahkan
+ke
+dalam
+1 liter
+larutan
+buffer
+sebelum
+terjadi
+perubahan
+pH yang
+signifikan
+(
+biasanya
+sebesar
+1
+satuan
+pH).
+Secara
+matematis
+,
+kapasitas
+buffer (
+β)
+dapat
+dinyatakan
+sebagai
+:
+β
+di mana:
+β =
+kapasitas
+buffer
+n =
+jumlah
+mol
+asam
+/
+basa
+yang
+ditambahkan
+(pH) =
+perubahan
+pH
+Beberapa
+faktor
+yang
+mempengaruhi
+kapasitas
+buffer
+antara
+lain:
+a.
+Konsentrasi
+komponen
+buffer
+Semakin
+tinggi
+konsentrasi
+asam
+lemah
+dan
+basa
+konjugatnya
+,
+semakin
+besar
+kapasitas
+buffer.
+b.
+Perbandingan
+komponen
+buffer
+Kapasitas
+buffer
+maksimum
+terjadi
+ketika
+konsentrasi
+asam
+dan
+basa
+konjugatnya
+sama
+(pH =
+pKa
+),
+sesuai
+dengan
+persamaan
+Persamaan
+Henderson-Hasselbalch:
+pH =
+pKa
++
+c. Nilai
+pKa
+Larutan
+buffer
+bekerja
+paling
+efektif
+ketika
+pH
+larutan
+mendekati
+nilai
+pKa
+dari
+asam
+lemah
+yang
+digunakan
+.
+
+--- SLIDE 29 ---
+Peranan
+larutan
+Penyangga
+dalam
+Tubuh
+MH
+
+--- SLIDE 30 ---
+Tujuan
+pembelajaran
+
+--- SLIDE 31 ---
+Penerapan
+larutan
+penyangga
+dalam
+bidang
+kesehatan
+
+--- SLIDE 32 ---
+Video
+pembelajaran
+:
+https://youtu.be/tGxgFGWV5vs?si=kQOUAlQDyb2-qSUj
+https://youtu.be/IAOZ98YlKro?si=hw06vbJ5BQS1KcFg
+
+--- SLIDE 33 ---
+
+--- SLIDE 34 ---
+
+--- SLIDE 35 ---
+Pengontrol
+pH pada air
+liur
+manusia
+Larutan
+penyangga
+dalam
+air
+liur
+manusia
+membantu
+menjaga
+pH
+mulut
+tetap
+berada
+pada
+rentang
+6,8.
+Larutan
+penyangga
+dalam
+air
+liur
+merupakan
+benteng
+pertama
+dalam
+menurunkan
+nilai
+pH
+makanan
+yang
+kita
+konsumsi
+serta
+menjaga
+email pada
+gigi
+kita
+tetap
+sehat
+.
+
+--- SLIDE 36 ---
+TUGAS
+Bentuk
+kelompok
+menjadi
+9
+kelompok
+.
+Buatlah
+desain
+infografis
+audio visual
+dari
+pertanyaan
+berikut
+!
+Sebutkan
+1
+produk
+yang
+menggunakan
+larutan
+penyangga
+dan
+jelaskan
+fungsinya
+!
+Sebutkan
+komponen
+penyangganya
+,
+cara
+kerjanya
+,
+disertai
+reaksi
+yang
+terjadi
+!
+Kaitkan
+penggunaan
+larutan
+penyangga
+pada
+produk
+dengan
+tujuan
+Sustainable Development Goals
+khususnya
+:
+Pendidikan
+berkualitas
+(Quality Education)
+Kehidupan
+sehat
+dan
+sejahtera
+(Good Health and Well-being)
+Ekosistem
+darat
+/air
+(Life on Land / Life Below Water)
+Mengapa
+larutan
+penyangga
+penting
+dalam
+produk
+tersebut
+!
+Apa
+dampak
+yang
+mungkin
+terjadi
+jika
+suatu
+produk
+tidak
+menggunakan
+larutan
+penyangga
+?
+Bagaimana
+inovasi
+berbasis
+larutan
+penyangga
+dapat
+mendukung
+pembangunan
+berkelanjutan
+di masa
+depan
+?
+
+--- SLIDE 37 ---
+Peranan
+larutan
+Penyangga
+dalam
+Bidang
+Farmasi
+
+--- SLIDE 38 ---
+Aspirin obat penghilang nyeri
+Asam
+asetilsalisilat
+merupakan
+komponen
+utama
+dari
+tablet aspirin,
+merupakan
+obat
+penghilang
+rasa
+nyeri
+.
+Adanya
+asam
+pada aspirin
+dapat
+menyebabkan
+perubahan
+pH pada
+perut
+.
+Perubahan
+pH
+ini
+mengakibakan
+pembentukan
+hormon
+,
+untuk
+merangsang
+penggumpalan
+darah
+,
+terhambat
+;
+sehingga
+pendarahan
+tidak
+dapat
+dihindarkan
+. Oleh
+karena
+itu
+, pada aspirin
+ditambahkan
+MgO yang
+dapat
+mentransfer
+kelebihan
+asam
+.
+
+--- SLIDE 39 ---
+Obat tetes Mata
+Obat
+tetes
+mata
+mengandung
+asam
+borat
+, tris, dan
+fosfat
+untuk
+menjaga
+agar pH
+sekitar
+6,5-7,6
+
+--- SLIDE 40 ---
+Peranan
+larutan
+Penyangga
+dalam
+bidang
+Industri
+
+--- SLIDE 41 ---
+Menjaga
+pH
+makanan
+olahan
+dalam
+kaleng
+agar
+tidak
+mudah
+rusak
+/
+teroksidasi
+Di industry
+makanan
+atau
+minuman
+ringan
+, natrium
+sitrat
+dan
+asam
+sitrat
+kerap
+digunakan
+sebagai
+pengawet
+yang
+baik
+dan
+alami
+
+--- SLIDE 42 ---
+Industri
+Kosmetik
+Pada industry
+sampo
+,
+produk
+sampo
+yang
+akan
+dibuat
+pH-
+nya
+harus
+sesuai
+dengan
+pH
+rambut
+dan
+kulit
+kepala
+.
+Rambut
+tersusun
+atas
+protein keratin yang
+ikatan
+hydrogen dan
+ikatan
+disulfida
+,
+dimana
+pH
+rambut
+pada
+rentang
+pH 4,6-6,0.
+Produk
+sampo
+yang pH
+terlalu
+tinggi
+atau
+rendah
+akan
+memutuskan
+ikatan
+protein,
+sehingga
+menyebabkan
+rambut
+menjadi
+rusak
+.
+
+--- SLIDE 43 ---
+Industri
+Kosmetik
+Losion
+bayi
+yang
+mencegah
+ruam
+dan
+pertumbuhan
+bakteri
+memiliki
+penyangga
+asam
+sitrat
+dan natrium
+laktat
+untuk
+menjaga
+pH 5,5 – 6,5
+
+--- SLIDE 44 ---
+Detergen
+Laundry
+Detergen
+laundry juga
+mengandung
+penyangga
+natrium
+lauril
+sulfat
+dan natrium Tripoli
+fosfat
+, agar pH
+sekitar
+7-10.
+
+--- SLIDE 45 ---
+Penetral
+Limbah
+Industri
+Larutan
+penyangga
+digunakan
+untuk
+menetralisir
+nilai
+pH yang
+terlalu
+tinggi
+/
+asam
+dan
+basa
+kuat
+dalam
+limbah
+industry,
+sehingga
+aman
+diolah
+lebih
+lanjut
+dan
+ramah
+lingkungan
+.
+Larutan
+penyangga
+yang
+dapat
+digunakan
+yaitu
+penyangga
+asetat
+.
+Contoh
+idustri
+pengolahan
+logam
+-
+mengurangi
+kadar
+bahaya
+dalam
+larutan
+logam
+
+--- SLIDE 46 ---
+PETIK PELAJARAN
+
+--- SLIDE 47 ---
+Terima Kasih

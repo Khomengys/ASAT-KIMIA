@@ -1,0 +1,153 @@
+Terdapat beberapa larutan: 
+(1) 20 mL NaOH 0,1 M; 
+(2) 20 mL CH3COOH 0,2 M; 
+(3) 20 mL Ca(OH)2 0,5 M; 
+(4) 20mL HCl 0,1 M; dan
+(5) 20 mL HCN 1 M. 
+Campuran yang menghasilkan larutan penyangga adalah .... (jawaban lebih dari 1)
+A. (1) dan (2) 
+B. (1) dan (4) 
+C. (2) dan (3) 
+D. (3) dan (4) 
+E. (3) dan (5) 
+Seorang teknisi laboratorium mencampurkan 30 mL asam lemah HA 0,2 M (Ka HA = 10-5) dengan 10 mL larutan Ca(OH)2 0,1 M. Berapakah pH campuran tersebut dan apa sifatnya?
+pH 5, bersifat garam terhidrolisis
+pH 5 - log 2, bersifat buffer
+pH 9, bersifat garam terhidrolisis
+pH 9, bersifat buffer
+pH 9 + log 2, bersifat buffer
+Beberapa campuran penyangga berikut ini: 
+(1) NH3 dengan (NH4)2SO4 
+(2) H2CO3 dengan HCO3- 
+(3) HF dengan NaF 
+(4) H2PO4- dengan HPO42- 
+(5) H2CO3 dengan NaHCO3 
+Komponen larutan penyangga dalam cairan intra sel pada makhluk hidup adalah .... 
+A. (1) 
+B. (2) 
+C. (3) 
+D. (4) 
+E. (5)
+Larutan buffer dibuat dari campuran asam benzoat (C6H5COOH) 0,1 M dan natrium benzoat (C6H5COONa) 0,1 M dalam 500 mL (Ka = 6. 10-5). Jika larutan tersebut diencerkan dengan air hingga volumenya menjadi 1 L, maka pH larutan akan... 
+Menjadi dua kali lipat lebih besar
+Menjadi setengah dari pH awal
+Mengalami penurunan drastis
+Tetap relatif tidak berubah
+Berubah menjadi pH netral 7
+Jika 60 mL asam lemah bervalensi satu dengan konsentrasi 0,1 M direaksikan dengan 20 mL Ca(OH)2 0,05 M, maka pH larutan yang terjadi adalah 5 – 2 log 2. pKa di atas adalah .... (log 2 = 0,3; log 4 = 0,6)
+4,3
+4,4
+4,7
+5,0
+5,1
+Seorang teknisi laboratorium membuat tiga larutan penyangga dan menguji kapasitasnya dengan menambahkan sedikit kristal NaOH sebagaimana gambar berikut.
+Urutan larutan yang memiliki kapasitas buffer paling efektif terhadap penambahan basa dari yang terkuat ke yang terlemah adalah …. 
+A>B>C
+A>C>B
+B>C>A
+B>A>C
+C>B>A
+Seorang apoteker hendak membuat larutan penyangga dengan mencampurkan larutan NH3 0,1 M dengan (NH4)2SO4 (Mr = 132) agar diperoleh pH larutan 9. Tentukan pernyataan yang benar dan salah dari prosedur pembuatannya (Kb NH3 = 10-5). 
+Untuk menghasilkan pH larutan penyangga 5 – log 2, larutan CH3COOH 0,2 M (Ka = 1 x 10-5) dicampurkan dengan larutan Ca(OH)2 0,1 M. Ke dalam campuran tersebut ditambahkan 0,08 g NaOH padat (Mr = 40). Pilihlah dua pernyataan yang sesuai dengan hasil campuran. (log 2 = 0,3; log 8 = 0,9)
+Volume CH3COOH dan Ca(OH)2 yang dicampurkan secara berturut-turut adalah 45 mL dan 15 mL
+Rasio mol asam lemah dan basa konjugasi campuran yang baru 8 : 1
+pH penyangga setelah penambahan NaOH menjadi 5 – log 8 
+Kapasitas penyangga 5 x 10-3 mol/pH
+Asam asetat 0,1 M sebanyak 200 mL ditambahkan NaOH sehingga pH larutan menjadi 5 – log 4. Jika dianggap volume larutan tidak berubah dan Ka CH3COOH=1 x 10-5, maka banyaknya NaOH yang harus ditambahkan adalah .... (Mr NaOH = 40)
+4,00 gram
+2,00 gram
+1,00 gram
+0,24 gram
+0,16 gram
+Bila kelarutan perak sulfida, Ni3(AsO4)2 adalah s mol/liter, maka Ksp zat tersebut adalah....
+4s3 
+16s4 
+27s4
+108s5
+256s5
+Diketahui: 
+Ksp Ag2CO3 = 8 x 10-12
+Ksp AgCl = 2 x 10-10
+Ksp Ag2S = 8 x 10-50
+Ksp Ag3PO4 = 1 x 10-18
+Urutan kelarutan garam-garam tersebut dari yang terbesar ke yang terkecil adalah …. 
+AgCl – Ag2CO3 – Ag3PO4 – Ag2S
+Ag2S – AgCl – Ag3PO4 – Ag2CO3
+Ag2CO3 – Ag3PO4 – AgCl – Ag2S
+Ag2S – Ag3PO4 – Ag2CO3 – AgCl
+AgCl – Ag2S – Ag2CO3 – Ag3PO4
+Jika Ksp AgCl = 1 x 10-10, maka AgCl yang terdapat di dalam 500 mL larutan jenuh AgCl ada sebanyak …. (Ar Ag = 108; Cl = 35,5)
+0,7175 mg
+1,43 mg
+2,86 mg
+14,3 mg
+28,6 mg
+Diketahui Ksp HgCl2 pada suhu ruang adalah 4 × 10-15. Konsentrasi ion Cl- dalam larutan jenuhnya adalah.... 
+3 × 10-5 M
+2 × 10-5 M
+1 × 10-5 M
+2 × 10-15 M
+9 × 10-15 M
+Pada suhu tertentu 0,350 g BaF2 (Mr = 175) melarut dalam air murni membentuk 1 L larutan jenuh. Tentukan benar atau salah dari pernyatan berikut yang sesuai dengan informasi di atas. 
+Untuk endapan CaF₂ (Ksp = 3,9 × 10⁻¹¹), kelarutan akan meningkat jika …. (pilih dua jawaban yang tepat)
+Ditambahkan larutan NaF
+Ditambahkan larutan BaCl₂
+pH larutan diturunkan
+Suhu diturunkan
+Dilarutkan dalam air panas
+Kelarutan AgCl dalam larutan NaCl 0,1 M adalah (Ksp AgCl = 1,0 × 10⁻¹⁰) .…
+1,0 × 10⁻⁵ mol/L
+1,0 × 10⁻6 mol/L
+1,0 × 10⁻⁹ mol/L
+1,0 × 10⁻¹⁰ mol/L
+1,0 × 10⁻¹¹ mol/L
+Larutan jenuh senyawa hidroksida dari suatu logam M, M(OH)3 mempunyai pH = 9,00. Harga Ksp dari senyawa ini adalah .… 
+A. 3,3 × 10–21 
+B. 3,0 × 10–20 
+C. 1,0 × 10–10 
+D. 3,0 × 10–36 
+E. 3,3 × 10–37
+Sebanyak 200 mL larutan Ca(NO3)2 0,001 M dicampurkan dengan 300 mL larutan Na2SO4 0,01 M. Diketahui Ksp CaSO4 = 2,4 × 10−5. Pilihlah dua pernyataan yang benar yang menggambarkan kondisi campuran! 
+A. Konsentrasi ion Ca2+ dalam campuran adalah 4 × 10−4 M. 
+B. Nilai hasil kali ion (Qsp) dari CaSO4 adalah 2,4 × 10−5. 
+C. Akan terbentuk endapan CaSO4. 
+D. Nilai hasil kali ion (Qsp) dari CaSO4 lebih kecil dari Ksp. 
+E. Konsentrasi ion SO42− dalam campuran adalah 6 × 10−3 M. 
+Air sadah mengandung ion Ca2+ dan Mg2+ yang dapat diendapkan sebagai hidroksida. Diketahui Ksp Ca(OH)2 = 5,5 × 10-6 dan Ksp Mg(OH)2 = 1,8 × 10-11.
+Jika suatu sampel air mengandung [Ca2+] = 0,01 M dan [Mg2+] = 0,005 M, manakah pernyataan berikut yang sesuai mengenai pengendapan selektifnya?
+Mg(OH)2 akan mengendap lebih dahulu daripada Ca(OH)2.
+pH minimum untuk memulai pengendapan Mg(OH)2 adalah sekitar 9,6. 
+Pada pH = 11, kedua ion logam telah mengendap sempurna.
+Penambahan Na2CO3 dapat digunakan sebagai alternatif untuk melunakkan air sadah.
+Endapan Ca(OH)2 bersifat basa dan dapat larut dalam asam.
+Sebanyak 200 mL larutan AgNO3 0,02 M, masing-masing dimasukkan ke dalam 5 wadah yang berisi 5 jenis larutan yang mengandung ion S2-, PO43-, CrO42-, Br- dan SO42- dengan volume dan molaritas yang sama. Jika harga Ksp Ag2S = 2 x 10-49, Ag3PO4 = 1 x 10-20, Ag2CrO4= 6 x 10-5, AgBr = 5 x 10-13, Ag2SO4 = 3 x 10-5. Maka garam yang akan larut adalah .... 
+A. Ag2S dan Ag3PO4 
+B. Ag2S dan AgBr 
+C. Ag2CrO4 dan Ag2SO4 
+D. Ag3PO4 dan AgBr 
+E. AgBr dan Ag2SO4
+Sekelompok praktikan sedang bereksperimen memprediksi terjadinya endapan di laboratorium. Mereka mencampurkan sebanyak 300 mL larutan NaOH 2.10-4 M ke dalam 5 tabung reaksi yang masing-masing berisi 300 mL larutan yang mengaridung ion Mg2+, Mn2+, Cu2+, Ca2+ dan Zn2+ dengan konsentrasi 2.10-4 M. 
+Jika diketahui data Ksp beberapa senyawa: 
+Mg(OH)2 = 7,2 x 10-11; 
+Mn(OH)2= 1,6 x 10-13;
+Cu(OH)2 = 4,8 x 10-20;
+Ca(OH)2 = 6,5 x 10-6; dan
+Zn(OH)2 = 3,0 x 10-16. 
+Maka campuran yang menghasilkan endapan adalah .... (jawaban lebih dari 1)
+Mg(OH)2 
+Mn(OH)2
+Cu(OH)2 
+Ca(OH)2 
+Zn(OH)2 
+--- TABLE 1 ---
+ || B || S
+Mencampurkan 100 mL larutan NH3 dengan 6,6 gram kristal (NH4)2SO4 || || 
+Mencampurkan larutan 50 mL NH3 0,1 M dengan 2,5 mmol larutan (NH4)2SO4 || || 
+Mencampurkan larutan NH3 0,1 M dengan larutan (NH4)2SO4 0,2 M dengan perbandingan volume 2 : 1 || || 
+--- TABLE 2 ---
+ || B || S
+Kelarutan BaF2 dalam air murni adalah 0,002 mol/L || || 
+Kelarutan BaF2 menurun jika dilarutkan dalam larutan KOH || || 
+Kelarutan BaF2 meningkat jika ditambahkan larutan NaF 0,1 M || || 
+Rumus Ksp BaF2 adalah 4s3 || || 
+Hasil kali kelarutan BaF2 pada suhu ini adalah 3,2 x 10-9 || ||

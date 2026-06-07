@@ -1,0 +1,282 @@
+--- PAGE 1 ---
+Naskah Soal - Bank Soal
+PENILAIAN HARIAN KELARUTAN DAN KSP
+Mata Pelajaran: Kimia Bab: Kelarutan dan Ksp
+Jumlah Soal: 15 Pembuat: FEBRI SAPUTRI
+Dicetak: 24/05/2026 18:15
+Petunjuk:
+1. Baca setiap soal dengan teliti sebelum menjawab.
+2. Untuk pilihan ganda, pilih jawaban yang paling tepat.
+3. Untuk soal isian/essay, tulis jawaban dengan jelas.
+1. Diketahui Ksp Ag ₂ CrO ₄ = 4 x . Konsentrasi ion Ag+ yang terdapat pada
+larutan jenuh di dalamnya adalah ….
+1
+poin
+A. 5 x 
+B. 2 x 
+C. 1 x 
+D. 1 x 
+E. 2 x 
+2. Jika kelarutan garam Ba ₃ (PO ₄ ) ₂ = a mol/L, nilai Ksp Ba ₃ (PO ₄ ) ₂ adalah …. 1 poin
+A.
+B.
+C.
+D.
+E.
+3. Jika diketahui Ksp SrSO ₄ = 1,6 x , massa SrSO ₄ yang terlarut dalam 1L larutan
+jenuh SrSO ₄ sebesar …. (Mr SrSO ₄ = 184)
+1
+poin
+A. 11,5 mg
+B. 18,4 mg
+C. 36,8 mg
+D. 73,6 mg
+E. 147,2 mg
+10−12
+10−5
+10−5
+10−5
+10−4
+10−4
+4a5
+9a5
+27a5
+108a5
+135a5
+10−7
+5/24/26, 6:16 PM Cetak Soal - PENILAIAN HARIAN KELARUTAN DAN KSP - CBT Teladan
+https://cbtteladan.my.id/guru/question-banks/57/print-questions 1/6
+
+--- PAGE 2 ---
+4. Suatu tim pengawas kualitas air sedang memeriksa kemungkinan terbentuknya
+endapan timbal(II) sulfat dalam limbah industri. Jika diketahui Ksp PbSO ₄ = 1,6 x
+, campuran manakah dari larutan - larutan berikut yang menghasilkan
+endapan PbSO ₄ ?
+1
+poin
+A. 100 mL larutan PbCl ₂ M dengan 100 mL larutan Na ₂ SO ₄ M  
+B. 500 mL larutan PbCl ₂ M dengan 500 mL larutan Na ₂ SO ₄ M
+C. 100 mL larutan PbCl ₂ M dengan 100 mL larutan Na ₂ SO ₄ M  
+D. 100 mL larutan Pb(OH) ₂ M dengan 50 mL larutan H ₂ SO ₄ M  
+E. 500 mL larutan Pb(OH) ₂ dengan 100 mL larutan H ₂ SO ₄ M  
+5. Berikut nilai Ksp beberapa senyawa sulfat.
+Ksp CaSO ₄ = 2,4 x 
+Ksp PbSO ₄ = 1,7 x 
+Ksp SrSO ₄ = 2,5 x 
+Ksp BaSO ₄ = 1,1 x 
+Ke dalam empat tabung berisi masing-masing 100 mL larutan yang mengandung
+ion , , , dan dengan konsentrasi yaitu 1 x M dicampur
+dengan 100 mL larutan Na ₂ SO ₄ 0,001 M. Campuran yang menghasilkan garam
+sulfat berupa endapan adalah ….
+1
+poin
+A. CaSO ₄ dan SrSO ₄
+B. SrSO ₄ dan BaSO ₄
+C. CaSO ₄ dan BaSO ₄
+D. SrSO ₄ dan PbSO ₄
+E. BaSO ₄ dan PbSO ₄
+6. Larutan Ba(NO ₃ ) ₂ 0,10 M sebanyak 50 mL dicampur dengan 50 mL larutan
+Na ₂ CO ₃ 0,10 M. Diketahui Ksp BaCO ₃ = 8,1 × 10 ⁻⁹ . Pilih tiga pernyataan yang benar
+terkait campuran tersebut! (Mr BaCO ₃ = 197)
+2
+poin
+A. Kelarutan ion Ba ²⁺ adalah 0,01 M.
+B. Nilai Qsp campuran adalah 2,5 × 10 ⁻³ .
+C. Pada campuran tersebut tidak terjadi endapan karena Qsp < Ksp.
+D. Pada campuran tersebut terjadi endapan BaCO ₃ karena Qsp > Ksp.
+E. Terbentuk endapan putih BaCO ₃ sebanyak 0,985 gram
+10‐ 8
+10‐ 2 10‐ 2
+10‐ 5 10‐ 5
+10‐ 4 10‐ 4
+10‐ 4 10‐ 4
+10‐ 5 10‐ 5
+10‐ 6
+10‐ 8
+10‐ 7
+10‐ 10
+Ca2+ Sr2+ Ba2+ Pb2+ 10−4
+5/24/26, 6:16 PM Cetak Soal - PENILAIAN HARIAN KELARUTAN DAN KSP - CBT Teladan
+https://cbtteladan.my.id/guru/question-banks/57/print-questions 2/6
+
+--- PAGE 3 ---
+7. Seorang praktikan melakukan percobaan dengan melarutkan garam perak(II)
+kromat ( ) ke dalam tiga gelas kimia berbeda, yang berisi:
+Gelas 1: air murni l
+Gelas 2: larutan 0,1 M.
+Gelas 3: larutan 0,2 M.
+Pilihlah dua pernyataan yang tepat mengenai hasil pelarutan garam tersebut.
+2
+poin
+A. Kelarutan pada larutan lebih kecil daripada air murni
+B. Garam lebih mudah larut dalam larutan 0,2 M daripada dalam larutan
+ 0,1 M
+C. Kelarutan dalam larutan menurun karena pengaruh ion senama
+D. Garam lebih mudah larut dalam larutan 0,2 M daripada dalam air
+E. Pelarutan garam dalam larutan akan menurunkan nilai Ksp 
+8. Larutan jenuh kalsium oksalat (CaC ₂ O ₄ , Ksp = ) disiapkan. Senyawa ini
+merupakan penyusun batu ginjal.
+Tentukan benar atau salah dari pernyataan berikut mengenai kelarutan CaC ₂ O ₄ . (
+ = 4,8)
+2
+poin
+1. Kelarutan molar CaC ₂ O ₄ dalam air murni adalah .
+( ) BENAR ( ) SALAH
+2. Penambahan asam klorida encer akan mengurangi kelarutan CaC ₂ O ₄ .
+( ) BENAR ( ) SALAH
+3. Penambahan kalsium klorida (CaCl ₂ ) akan mengurangi kelarutan CaC ₂ O ₄ .
+( ) BENAR ( ) SALAH
+4. Kelarutan CaC ₂ O ₄ dalam larutan natrium oksalat 0,01 M adalah .
+( ) BENAR ( ) SALAH
+5. Pengenceran akan meningkatkan nilai sehingga akan melarutkan endapan
+( ) BENAR ( ) SALAH
+Ag CrO 
+2 4
+AgNO 
+3
+AgNO 
+3
+Ag CrO 
+2 4 AgNO 
+3
+Ag CrO 
+2 4 AgNO 
+3
+AgNO 
+3
+Ag CrO 
+2 4 AgNO 
+3
+Ag CrO 
+2 4 AgNO 
+3
+Ag CrO 
+2 4 AgNO 
+3 Ag CrO 
+2 4
+2,3×10−9
+ 23
+4,8×10 M−5
+2,3×10 M−7
+Q 
+sp
+5/24/26, 6:16 PM Cetak Soal - PENILAIAN HARIAN KELARUTAN DAN KSP - CBT Teladan
+https://cbtteladan.my.id/guru/question-banks/57/print-questions 3/6
+
+--- PAGE 4 ---
+9. Sebuah laboratorium pengolahan air ingin memisahkan ion magnesium dari
+larutan limbah dengan menambahkan natrium hidroksida (NaOH).
+Ion magnesium akan mengendap sebagai magnesium hidroksida .
+Diketahui: Konsentrasi ion magnesium ( = 2 x M) dan Nilai Ksp
+ = 8 x .
+2
+poin
+1. Konsentrasi minimum ion agar endapan mulai terbentuk adalah 2 x M.
+( ) BENAR ( ) SALAH
+2. Jika konsentrasi ion lebih kecil daripada 2 x M, maka akan terbentuk endapan
+Mg(OH) ₂ .
+( ) BENAR ( ) SALAH
+3. Jika ion ditambahkan terus-menerus, jumlah endapan Mg(OH) ₂ akan bertambah.
+( ) BENAR ( ) SALAH
+10. Ion fluorida (F ⁻ ) dalam air limbah dapat diidentifikasi dengan menambahkan
+larutan kalsium nitrat Ca(NO ₃ ) ₂ . Jika suatu sampel air limbah mengandung ion
+fluorida dengan konsentrasi tertentu, manakah dua tindakan atau data yang
+benar agar endapan kalsium fluorida (CaF ₂ ) mulai terbentuk? (Pilih 2 jawaban
+benar)
+2
+poin
+A. Menambahkan larutan Ca(NO ₃ ) ₂ hingga hasil kali ion melebihi nilai
+B. Mengencerkan larutan dengan air murni agar konsentrasi ion meningkat
+C. Menguapkan sebagian pelarut sehingga konsentrasi ion-ion meningkat
+D. Menambahkan zat pengompleks ion Ca ²⁺ agar endapan lebih mudah terbentuk
+E. Menurunkan konsentrasi ion fluorida supaya larutan cepat jenuh
+11. Berikut beberapa garam dan Ksp-nya.
+(1) CdC ₂ O ₄ (Ksp = 15 x )
+(2) SrC ₂ O ₄ (Ksp = 15 x )
+(3) PbC ₂ O ₄ (Ksp = 8,6 x )
+(4) ZnC ₂ O ₄ (Ksp = 1,4 x )
+Urutan kelarutan senyawa tersebut dari yang kecil ke besar adalah ….
+1 poin
+A. (1), (2), (4), dan (3)
+B. (2), (1), (4), dan (3)
+C. (3), (4), (1), dan (2)
+D. (3), (1), (4), dan (2)
+E. (4), (1), (2), dan (3)
+(Mg(OH) )2
+[Mg ]2+ 10−3
+Mg(OH)2 10−12
+OH− 10−4
+OH− 10−4
+OH−
+10−3
+10−1
+10−10
+10−9
+5/24/26, 6:16 PM Cetak Soal - PENILAIAN HARIAN KELARUTAN DAN KSP - CBT Teladan
+https://cbtteladan.my.id/guru/question-banks/57/print-questions 4/6
+
+--- PAGE 5 ---
+12. Kelarutan garam PbI ₂ yang sukar larut akan meningkat jika ke dalam larutan …. 1 poin
+A. ditambah Pb(NO ₃ ) ₂
+B. ditambah KI
+C. ditambah akuades
+D. diturunkan suhunya
+E. ditambah Hl
+13. Dalam proses pemurnian logam perak, salah satu senyawa yang dapat terbentuk
+adalah perak(I) fosfat (Ag ₃ PO ₄ ) yaitu garam yang sukar larut dalam air. Pada
+laboratorium analisis, seorang siswa mencoba melarutkan ke dalam larutan
+natrium fosfat (Na ₃ PO ₄ ) 0,01 M untuk mengamati pengaruh ion senama terhadap
+kelarutan garam.
+Diketahui: Ksp Ag ₃ PO ₄ = 2,7 x 
+Berdasarkan data tersebut, kelarutan Ag ₃ PO ₄ dalam larutan Na ₃ PO ₄ 0,01 M
+adalah ....
+1
+poin
+A. 1,0 x M
+B. 1,0 x M
+C. 2,0 x M
+D. 2,7 x M
+E. 2,7 x M
+14. Kelarutan PbSO ₄ pada suhu 25 C adalah 38 mg/L. Jika ke dalam 200 mL air
+dilarutkan PbSO ₄ sebanyak 10 mg, maka kondisi campuran yang akan terjadi
+adalah ….
+1
+poin
+A. seluruh PbSO ₄ terlarut membentuk larutan belum jenuh
+B. seluruh PbSO ₄ terlarut membentuk larutan jenuh
+C. terbentuk larutan jenuh dan tersisa endapan sebanyak 2,4 mg
+D. terbentuk larutan lewat jenuh dan endapan sebanyak 7,6 mg
+E. seluruh PbSO ₄ mengendap karena melebihi kelarutan maksimum
+10−19
+10−5
+10−6
+10−6
+10−7
+10−18
+o
+5/24/26, 6:16 PM Cetak Soal - PENILAIAN HARIAN KELARUTAN DAN KSP - CBT Teladan
+https://cbtteladan.my.id/guru/question-banks/57/print-questions 5/6
+
+--- PAGE 6 ---
+15. Sebuah industri pelapisan logam menghasilkan limbah yang mengandung ion
+. Untuk mengurangi pencemaran, teknisi laboratorium menambahkan
+beberapa zat berbeda ke dalam sampel limbah. Data pengamatan ditunjukkan
+pada tabel berikut.
+Zat yang ditambahkan Hasil pengamatan
+NaNO ₃ Tidak terbentuk endapan
+Na ₂ SO ₄ Terbentuk endapan putih
+Air panas Endapan berkurang sedikit
+HCl encer Larutan tetap keruh
+Diketahui PbSO ₄ merupakan garam sukar larut.
+Kesimpulan yang paling tepat berdasarkan data tersebut adalah ….
+1
+poin
+A. kelarutan PbSO ₄ meningkat karena adanya ion senama
+B. ion sulfat menyebabkan ion mengendap sebagai PbSO ₄
+C. pemanasan selalu memperbesar pembentukan endapan
+D. ion nitrat memperkecil harga Ksp
+E. HCl mengubah PbSO ₄ menjadi gas
+Pb2+
+Pb2+
+5/24/26, 6:16 PM Cetak Soal - PENILAIAN HARIAN KELARUTAN DAN KSP - CBT Teladan
+https://cbtteladan.my.id/guru/question-banks/57/print-questions 6/6

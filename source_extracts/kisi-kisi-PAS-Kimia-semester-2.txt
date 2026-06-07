@@ -1,0 +1,259 @@
+--- PAGE 1 ---
+KISI-KISI SOAL PENILAIAN AKHIR SEMESTER (PAS)
+Mata Pelajaran: Kimia
+Materi Pokok: Larutan Penyangga (Buffer) & Kelarutan dan Tetapan Hasil Kali Kelarutan (K_{sp})
+No. Topik Utama Materi Pokok / Garis Besar Soal Tipe Soal
+1
+Larutan 
+Penyangga
+Karakteristik dan sifat-sifat umum larutan 
+penyangga. PG (Pilihan Ganda)
+2
+Larutan 
+Penyangga
+Identifikasi komponen campuran pembentuk sistem 
+penyangga. PG (Pilihan Ganda)
+3
+Larutan 
+Penyangga
+Perhitungan nilai pH campuran asam kuat dan 
+basa lemah sisa. PG (Pilihan Ganda)
+4
+Larutan 
+Penyangga
+Penentuan volume komponen untuk membuat 
+larutan penyangga dengan pH tertentu.PG (Pilihan Ganda)
+5
+Larutan 
+Penyangga
+Perhitungan massa garam konjugasi yang harus 
+ditambahkan pada asam lemah. PG (Pilihan Ganda)
+6
+Larutan 
+Penyangga
+Sistem penyangga alami utama di dalam tubuh 
+manusia.
+MCMA (Pilihan Ganda 
+Kompleks)
+7
+Larutan 
+Penyangga
+Analisis sifat keasaman (lakmus) pada berbagai 
+variasi campuran penyangga.
+BSJ (Benar/Salah 
+Majemuk)
+8
+Larutan 
+Penyangga
+Analisis kuantitatif (mol/volume) dan komponen 
+pada sistem penyangga basa.
+MCMA (Pilihan Ganda 
+Kompleks)
+9
+Larutan 
+Penyangga
+Pengaruh penambahan sedikit asam kuat terhadap 
+komponen larutan penyangga.
+MCMA (Pilihan Ganda 
+Kompleks)
+10
+Larutan 
+Penyangga
+Perhitungan volume asam kuat valensi dua untuk 
+membuat buffer dari basa lemah. PG (Pilihan Ganda)
+11
+Larutan 
+Penyangga
+Mekanisme kerja komponen penyangga fosfat 
+dalam mengikat ion luar. PG (Pilihan Ganda)
+12
+Larutan 
+Penyangga
+Aplikasi konsep kesetimbangan buffer darah pada 
+fenomena fisiologis.
+BSJ (Benar/Salah 
+Majemuk)
+13
+Larutan 
+Penyangga
+Analisis efektivitas kapasitas buffer berdasarkan 
+visualisasi data konsentrasi larutan. PG (Pilihan Ganda)
+14
+Larutan 
+Penyangga
+Evaluasi kesesuaian nilai pKa asam organik untuk 
+kestabilan pH produk kosmetik.
+BSJ (Benar/Salah 
+Majemuk)
+15
+Larutan 
+Penyangga
+Fungsi praktis larutan penyangga pada produk 
+pangan komersial. PG (Pilihan Ganda)
+16
+Larutan 
+Penyangga
+Perubahan nilai pH dan kapasitas buffer pasca 
+intervensi asam kuat.
+BSJ (Benar/Salah 
+Majemuk)
+17
+Larutan 
+Penyangga
+Analisis perbandingan komponen dan massa zat 
+pada sediaan buffer asam format.
+MCMA (Pilihan Ganda 
+Kompleks)
+18
+Larutan 
+Penyangga
+Faktor-faktor mendasar yang memengaruhi 
+besarnya kapasitas kerja buffer.
+MCMA (Pilihan Ganda 
+Kompleks)
+19
+Larutan 
+Penyangga
+Dampak berbagai perlakuan fisik/kimia terhadap 
+signifikansi pergeseran pH buffer.
+BSJ (Benar/Salah 
+Majemuk)
+20
+Larutan 
+Penyangga
+Penentuan nilai konstanta keasaman (pKa) 
+berdasarkan perbandingan komponen penyangga 
+yang diketahui pH-nya. PG (Pilihan Ganda)
+21
+Kesetimbangan 
+(K_{sp})
+Definisi dan konsep dasar tetapan hasil kali 
+kelarutan (K_{sp}) senyawa garam sukar larut.PG (Pilihan Ganda)
+22
+Kesetimbangan 
+(K_{sp})
+Formulasi matematis hubungan kelarutan (s) 
+dengan tetapan K_{sp} senyawa biner.PG (Pilihan Ganda)
+
+--- PAGE 2 ---
+23
+Kesetimbangan 
+(K_{sp})
+Perhitungan massa zat terlarut dalam volume 
+larutan jenuh tertentu. PG (Pilihan Ganda)
+24
+Kesetimbangan 
+(K_{sp})
+Formulasi matematis hubungan kelarutan (s) 
+dengan tetapan K_{sp} senyawa poliatomik.PG (Pilihan Ganda)
+25
+Kesetimbangan 
+(K_{sp})
+Perhitungan nilai kelarutan (s) senyawa basa sukar 
+larut dari data K_{sp} murni. PG (Pilihan Ganda)
+26
+Kesetimbangan 
+(K_{sp})
+Analisis perbandingan kelarutan zat akibat 
+pengaruh penambahan ion senama. PG (Pilihan Ganda)
+27
+Kesetimbangan 
+(K_{sp})
+Pengaruh perubahan lingkungan pH (keasaman) 
+terhadap tingkat kelarutan zat. PG (Pilihan Ganda)
+28
+Kesetimbangan 
+(K_{sp})
+Pengurutan tingkat kemudahan larut beberapa 
+garam berdasarkan perbandingan nilai K_{sp}.PG (Pilihan Ganda)
+29
+Kesetimbangan 
+(K_{sp})
+Prediksi terbentuknya endapan melalui 
+pembandingan nilai kuosien reaksi (Q_{sp}) dan K_
+{sp}. PG (Pilihan Ganda)
+30
+Kesetimbangan 
+(K_{sp})
+Perhitungan konsentrasi minimal ion pengendap 
+agar zat mulai membentuk fase padat. PG (Pilihan Ganda)
+31
+Kesetimbangan 
+(K_{sp})
+Analisis kondisi kejenuhan cairan biologis tubuh 
+berdasarkan data klinis konsentrasi ion.
+MCMA (Pilihan Ganda 
+Kompleks)
+32
+Kesetimbangan 
+(K_{sp})
+Penentuan urutan pengendapan dan kondisi 
+selektif campuran dua ion logam pasca 
+penambahan pereaksi sulfat.
+MCMA (Pilihan Ganda 
+Kompleks)
+33
+Kesetimbangan 
+(K_{sp})
+Analisis gejala kimiawi (pergeseran 
+kesetimbangan) akibat penambahan ion senama 
+pada basa sukar larut.
+MCMA (Pilihan Ganda 
+Kompleks)
+34
+Kesetimbangan 
+(K_{sp})
+Perhitungan nilai konsentrasi ion setelah 
+pencampuran volume seimbang untuk memprediksi 
+fase larutan.
+MCMA (Pilihan Ganda 
+Kompleks)
+35
+Kesetimbangan 
+(K_{sp})
+Identifikasi tindakan fisik atau penyesuaian 
+konsentrasi yang tepat agar pengendapan garam 
+halida mulai terjadi.
+MCMA (Pilihan Ganda 
+Kompleks)
+36
+Kesetimbangan 
+(K_{sp})
+Evaluasi efek pengenceran volume air terhadap 
+eksistensi endapan garam biner dari data Q_{sp} 
+dan K_{sp}.
+BSJ (Benar/Salah 
+Majemuk)
+37
+Kesetimbangan 
+(K_{sp})
+Analisis efektivitas pemisahan ion melalui metode 
+pengendapan bertingkat berdasarkan perbedaan 
+nilai K_{sp} yang signifikan.
+BSJ (Benar/Salah 
+Majemuk)
+38
+Kesetimbangan 
+(K_{sp})
+Analisis pengaruh manipulasi kondisi lingkungan 
+(pengenceran dan penambahan padatan) terhadap 
+nilai tetapan K_{sp} serta nilai Q_{sp}.
+BSJ (Benar/Salah 
+Majemuk)
+39
+Kesetimbangan 
+(K_{sp})
+Dampak regulasi tingkat keasaman 
+(penurunan/kenaikan pH) terhadap nilai kuosien 
+reaksi dan kelarutan kembali endapan hidroksida 
+logam.
+BSJ (Benar/Salah 
+Majemuk)
+40
+Kesetimbangan 
+(K_{sp})
+Formulasi perhitungan kelarutan dalam larutan 
+garam lain serta batasan kondisi agar tidak 
+terbentuk fase padat.
+BSJ (Benar/Salah 
+Majemuk)

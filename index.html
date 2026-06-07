@@ -1,0 +1,264 @@
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Buffer & Ksp Lab</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="ambient-particles" aria-hidden="true">
+      <span></span>
+      <span></span>
+      <span></span>
+      <span></span>
+      <span></span>
+      <span></span>
+    </div>
+    <header class="topbar">
+      <a class="brand" href="#home" data-page="home">
+        <span class="brand-mark"></span>
+        <span>bufferly</span>
+      </a>
+      <nav class="nav" aria-label="Navigasi utama">
+        <button class="nav-btn active" data-page="home">Teori</button>
+        <button class="nav-btn" data-page="simulator">Simulator</button>
+        <button class="nav-btn" data-page="cards">Memorize</button>
+        <button class="nav-btn" data-page="blueprint">Kisi-kisi</button>
+        <button class="nav-btn" data-page="practice">Latihan</button>
+        <button class="nav-btn" data-page="exam">Ujian</button>
+        <button class="nav-btn" data-page="acidbase">Asam Basa</button>
+      </nav>
+    </header>
+
+    <main>
+      <section id="home" class="page active">
+        <div class="hero">
+          <img src="assets/chem-hero.png" alt="Ilustrasi laboratorium kimia pastel" />
+          <div class="hero-copy">
+            <p class="eyebrow">Kimia XI Semester 2</p>
+            <h1>Larutan penyangga dan K<sub>sp</sub>, dibuat seperti lab kecil yang hidup.</h1>
+            <p>
+              Belajar dari konsep dasar, rumus, MBS/MRS, simulasi, hafalan, sampai latihan ujian
+              berdasarkan materi yang kamu berikan.
+            </p>
+            <div class="hero-actions">
+              <button class="primary" data-page="simulator">Mulai Simulasi</button>
+              <button class="secondary" data-page="practice">Kerjakan Latihan</button>
+              <a class="source-button" href="https://drive.google.com/drive/folders/1aXuKwSJpxQWG2eNImb2owERZBD340fg_" target="_blank" rel="noreferrer">Sumber Soal Asli</a>
+            </div>
+          </div>
+        </div>
+
+        <section class="band">
+          <div class="section-head">
+            <p class="eyebrow">Buku Ringkas</p>
+            <h2>Rangkuman teori lengkap</h2>
+          </div>
+          <div id="theoryGrid" class="theory-grid"></div>
+        </section>
+      </section>
+
+      <section id="simulator" class="page">
+        <div class="section-head">
+          <p class="eyebrow">Lab Interaktif</p>
+          <h2>Simulator penyangga dan K<sub>sp</sub></h2>
+        </div>
+        <div class="sim-grid">
+          <article class="panel lab-panel">
+            <div class="panel-head">
+              <h3>Buffer Lab</h3>
+              <span class="pill">MBS/MRS</span>
+            </div>
+            <div class="lab-visual buffer-visual">
+              <div class="beaker">
+                <div id="bufferLiquid" class="liquid"></div>
+              </div>
+              <div class="ph-meter">
+                <span>pH</span>
+                <strong id="bufferPh">-</strong>
+              </div>
+            </div>
+            <div class="form-grid">
+              <label>
+                Mode
+                <select id="bufferMode">
+                  <option value="acid">Asam lemah + basa kuat</option>
+                  <option value="base">Basa lemah + asam kuat</option>
+                  <option value="acidSalt">Asam lemah + garamnya</option>
+                  <option value="baseSalt">Basa lemah + garamnya</option>
+                </select>
+              </label>
+              <label>
+                pK<sub>a</sub> / pK<sub>b</sub>
+                <input id="bufferPk" type="number" step="0.1" value="5" />
+              </label>
+              <label>
+                M zat lemah
+                <input id="weakM" type="number" step="0.01" value="0.2" />
+              </label>
+              <label>
+                Volume zat lemah (mL)
+                <input id="weakV" type="number" step="1" value="100" />
+              </label>
+              <label>
+                M lawan / garam
+                <input id="strongM" type="number" step="0.01" value="0.1" />
+              </label>
+              <label>
+                Volume lawan / garam (mL)
+                <input id="strongV" type="number" step="1" value="50" />
+              </label>
+              <label>
+                Valensi lawan / ion garam
+                <input id="strongValence" type="number" step="1" value="1" />
+              </label>
+              <label>
+                Intervensi kecil
+                <select id="bufferAdd">
+                  <option value="none">Tidak ada</option>
+                  <option value="acid">Tambah sedikit asam kuat</option>
+                  <option value="base">Tambah sedikit basa kuat</option>
+                </select>
+              </label>
+              <label>
+                Mol intervensi
+                <input id="bufferAddMol" type="number" step="0.001" value="0.001" />
+              </label>
+            </div>
+            <button id="runBuffer" class="primary wide">Jalankan Buffer Lab</button>
+            <div id="bufferResult" class="result-box"></div>
+          </article>
+
+          <article class="panel lab-panel">
+            <div class="panel-head">
+              <h3>K<sub>sp</sub> Lab</h3>
+              <span class="pill cyan">Q<sub>sp</sub> vs K<sub>sp</sub></span>
+            </div>
+            <div class="lab-visual ksp-visual">
+              <div class="test-tube">
+                <div id="kspLiquid" class="liquid"></div>
+                <div id="precipitate" class="precipitate"></div>
+              </div>
+              <div class="ph-meter">
+                <span>Status</span>
+                <strong id="kspStatus">-</strong>
+              </div>
+            </div>
+            <div class="form-grid">
+              <label>
+                Garam
+                <select id="saltPreset"></select>
+              </label>
+              <label>
+                [Kation] setelah campur
+                <input id="cationC" type="number" step="0.0001" value="0.001" />
+              </label>
+              <label>
+                [Anion] setelah campur
+                <input id="anionC" type="number" step="0.0001" value="0.001" />
+              </label>
+              <label>
+                K<sub>sp</sub>
+                <input id="kspValue" type="number" step="0.0000000001" value="0.00000001" />
+              </label>
+            </div>
+            <button id="runKsp" class="primary wide">Jalankan K<sub>sp</sub> Lab</button>
+            <div id="kspResult" class="result-box"></div>
+          </article>
+        </div>
+      </section>
+
+      <section id="cards" class="page">
+        <div class="section-head">
+          <p class="eyebrow">Memorize</p>
+          <h2>Flashcard, rumus, dan kuis singkat</h2>
+        </div>
+        <div class="cards-layout">
+          <article class="flashcard" id="flashcard" tabindex="0">
+            <div class="flash-inner">
+              <div class="flash-face">
+                <p class="eyebrow" id="flashTag">Konsep</p>
+                <h3 id="flashFront"></h3>
+              </div>
+              <div class="flash-face flash-back">
+                <p class="eyebrow">Jawaban</p>
+                <h3 id="flashBack"></h3>
+              </div>
+            </div>
+          </article>
+          <div class="panel">
+            <div class="panel-head">
+              <h3>Latihan hafalan</h3>
+              <span id="cardCounter" class="pill"></span>
+            </div>
+            <div class="card-actions">
+              <button id="prevCard" class="icon-btn" aria-label="Kartu sebelumnya">‹</button>
+              <button id="flipCard" class="primary">Balik Kartu</button>
+              <button id="nextCard" class="icon-btn" aria-label="Kartu berikutnya">›</button>
+            </div>
+            <div id="quickQuiz" class="quiz-box"></div>
+          </div>
+        </div>
+      </section>
+
+      <section id="blueprint" class="page">
+        <div class="section-head">
+          <p class="eyebrow">PAS Map</p>
+          <h2>Rangkuman kisi-kisi yang dibuka maknanya</h2>
+        </div>
+        <div id="blueprintList" class="blueprint-list"></div>
+      </section>
+
+      <section id="practice" class="page">
+        <div class="section-head">
+          <p class="eyebrow">Bank Latihan</p>
+          <h2>Soal dari pola file sumber</h2>
+        </div>
+        <div class="practice-shell">
+          <aside id="practiceMenu" class="side-list"></aside>
+          <article id="practiceQuestion" class="panel question-panel"></article>
+        </div>
+      </section>
+
+      <section id="exam" class="page">
+        <div class="section-head">
+          <p class="eyebrow">Simulasi PAS</p>
+          <h2>80 soal terurut sesuai 40 butir kisi-kisi</h2>
+        </div>
+        <div class="exam-tools">
+          <label>
+            Fokus kisi-kisi
+            <select id="examFilter">
+              <option value="all">Semua butir</option>
+            </select>
+          </label>
+          <button id="resetExam" class="secondary">Reset Jawaban</button>
+        </div>
+        <div id="examList" class="exam-list"></div>
+      </section>
+
+      <section id="acidbase" class="page">
+        <div class="section-head">
+          <p class="eyebrow">Fondasi</p>
+          <h2>Tabel asam/basa kuat-lemah dan kuis hafalan</h2>
+        </div>
+        <div class="acid-grid" id="acidBaseTables"></div>
+        <article class="panel">
+          <div class="panel-head">
+            <h3>Kuis cepat asam/basa</h3>
+            <span class="pill cyan" id="acidScore">0 benar</span>
+          </div>
+          <div id="acidQuiz" class="quiz-box"></div>
+        </article>
+      </section>
+    </main>
+
+    <footer>
+      <span>Sumber rumus dan pola soal: file materi, LKPD, kisi-kisi, dan bank soal yang diberikan.</span>
+      <a href="https://drive.google.com/drive/folders/1aXuKwSJpxQWG2eNImb2owERZBD340fg_" target="_blank" rel="noreferrer">Buka sumber soal asli di Google Drive</a>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>

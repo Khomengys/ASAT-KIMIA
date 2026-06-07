@@ -1,0 +1,109 @@
+--- PAGE 1 ---
+Kerjakan Latihan soal berikut ini! 
+1. Pada suhu tertentu hasil kali kelarutan TiCl (Mr = 240) adalah 1,0 x 10 -4. Jumlah 
+maksimum talium klorida yang dapat dilarutkan dalam 1 mL air pada suhu tersebut 
+adalah … mg. 
+ 
+2. Pada suhu tertentu, nilai Ksp Ba(OH) 2 adalah 4 x 10 -12. Pada suhu yang sama, 
+tentukan: 
+a. Kelarutan Ba(OH)2 di dalam air murni 
+b. Kelarutan Ba(OH)2 di dalam larutan yang mempunyai pH = 10 
+c. Kelarutan Ba(OH)2 di dalam larutan NaOH 0,01 M 
+ 
+3. Perhatikan garam-garam sukar larut berikut: 
+AgCl (Ksp = 1,8 × 10-10) 
+Ag2CrO4 (Ksp = 2,4 × 10-12) 
+Manakah pernyataan berikut yang benar? 
+1) Kelarutan molar AgCl dalam air murni lebih besar daripada kelarutan molar 
+Ag2CrO4. 
+2) Dalam larutan K2CrO4 0,01 M, kelarutan Ag2CrO4 adalah 2,4 × 10-10 M. 
+3) Penambahan KCl 0,1 M ke dalam larutan jenuh AgCl akan menurunkan 
+kelarutan AgCl. 
+4) Dalam larutan AgNO 3 0,001 M, kelarutan Ag 2CrO4 lebih besar daripada 
+kelarutan AgCl. 
+ 
+4. Larutan CaCl₂ 0,20 M sebanyak 100 mL dicampur dengan 100 mL larutan Na₂C₂O₄ 
+0,10 M. Apakah dalam pencampuran tersebut terjadi endapan jika diketahui Ksp 
+CaC₂O₄ = 2,3 × 10⁻⁹ dan Ar Ca = 40, C = 12, O = 16? 
+Perhatikan pernyataan berikut! 
+ B S 
+Konsentrasi ion Ca²⁺ setelah pencampuran menjadi 0,10 M. 
+Konsentrasi ion C₂O₄²⁻ setelah pencampuran menjadi 0,05 M. 
+Nilai hasil kali ion (Qsp) campuran adalah 5 × 10⁻³. 
+Karena Qsp > Ksp, maka terbentuk endapan CaC₂O₄. 
+Massa maksimum endapan CaC ₂O₄ yang terbentuk adalah 
+1,28 gram. 
+ 
+ 
+Tentukan benar atau salah dari pernyataan di atas! 
+ 
+5. Suatu larutan mengandung garam Fe(NO 3)2, Mn(NO 3)2, dan Zn(NO 3)2 masing‐
+masing dengan konsentrasi 0.01 M. Kedalam larutan tersebut ditambahkan NaOH 
+padat sehingga larutan yang diperoleh memiliki pH 9 maka endapan hidroksida 
+yang mengendap adalah... (Ksp Fe(OH 2)= 2,8 x 10‐16, Mn(OH) 2= 4,5 x 10‐14, dan 
+Zn(OH)2 = 4,5 x 10‐17) 
+A. tidak ada 
+B. ketiganya 
+C. hanya Zn(OH)2 
+D. hanya Mn(OH)2 
+E. Zn(OH)2 dan Fe(OH)2 
+ 
+
+--- PAGE 2 ---
+6. Dalam industri pengolahan air, pengendapan senyawa sulfida biasanya digunakan 
+untuk menghilangkan logam berat. Diketahui Ksp ZnS = 2,0 × 10 -25 dan Ksp NiS = 
+3,0 × 10-21. 
+Jika suatu limbah mengandung Zn 2+ dan Ni 2+ masing-masing 10 -4 M, manakah 
+pernyataan berikut yang sesuai? 
+1) Untuk memisahkan Zn 2+ dan Ni2+, ion sulfida (S 2–) harus ditambahkan dengan 
+konsentrasi yang terkontrol. 
+2) NiS akan mengendap lebih dahulu daripada ZnS. 
+3) Konsentrasi S2– maksimum yang dapat ditambahkan tanpa mengendapkan NiS 
+adalah 3,0 × 10-17 M. 
+4) Pada pH yang sangat rendah, kedua sulfida mungkin tidak mengendap. 
+ 
+7. Sebuah laboratorium pengolahan air ingin memisahkan ion magnesium dari larutan 
+limbah dengan menambahkan natrium hidroksida (NaOH). Ion magnesium akan 
+mengendap sebagai magnesium hidroksida 𝑀𝑔(𝑂𝐻)2. Diketahui: Konsentrasi ion 
+magnesium [Mg2+] = 2 × 10−3 M 
+Nilai Ksp Mg(OH)2 = 8 × 10−12 
+Tentukan konsentrasi minimum ion hidroksida [𝑂𝐻−]agar endapan 𝑀𝑔(𝑂𝐻)2mulai 
+terbentuk. 
+ 
+8. Ion bromida (𝐵𝑟−) dalam air limbah dapat diidentifikasi dengan menambahkan 
+larutan timbal(II) nitrat 𝑃𝑏(𝑁𝑂3)2. Jika suatu sampel air limbah mengandung ion 
+bromida dengan konsentrasi tertentu, manakah dua tindakan atau data yang benar 
+agar endapan timbal(II) bromida (𝑃𝑏𝐵𝑟2)mulai terbentuk? (Pilih 2 jawaban benar) 
+A. Menambahkan larutan Pb(NO₃)₂ hingga hasil kali ion melebihi nilai Ksp 
+B. Memperbesar konsentrasi ion Br⁻ sehingga nilai Qsp meningkat 
+C. Mengencerkan larutan dengan air murni agar ion lebih mudah bertumbukan 
+D. Menurunkan suhu larutan sehingga kelarutan PbBr₂ dapat berkurang 
+E. Endapan PbBr₂ terbentuk ketika nilai Qsp lebih kecil daripada Ksp 
+ 
+9. Seorang siswa menambahkan kristal kalsium fluorida (CaF ₂) ke dalam dua wadah 
+berbeda. Wadah pertama berisi air murni, sedangkan wadah kedua berisi larutan 
+NaF 0,1 M. Pilihlah dua pernyataan yang tepat mengenai proses pelarutan garam 
+tersebut. 
+A. Kelarutan CaF₂ dalam larutan NaF lebih kecil dibandingkan dalam air murni 
+B. Ion F ⁻ dari larutan NaF menyebabkan kesetimbangan pelarutan bergeser ke 
+kanan 
+C. Kelarutan CaF₂ menurun karena adanya efek ion senama 
+D. Nilai Ksp CaF₂ berubah menjadi lebih kecil dalam larutan NaF 
+E. Dalam air murni, CaF₂ lebih sukar larut dibandingkan dalam larutan NaF 
+ 
+10. Sebuah industri fotografi ingin memisahkan ion perak dari limbah cair dengan 
+menambahkan larutan natrium klorida (NaCl). Ion perak akan mengendap sebagai 
+perak klorida (AgCl). Diketahui: konsentrasi ion perak [Ag +] = 5 × 10 ⁻⁴ M dan nilai 
+Ksp AgCl = 1,0 × 10⁻¹⁰. Tentukan benar atau salah dari pernyataan berikut ini! 
+ 
+ B S 
+Konsentrasi minimum ion Cl⁻ agar endapan mulai terbentuk adalah 
+2 × 10⁻⁷ M. 
+ 
+
+--- PAGE 3 ---
+Jika konsentrasi ion Cl ⁻ lebih kecil daripada 2 × 10 ⁻⁷ M, maka 
+endapan AgCl tidak terbentuk. 
+ 
+Jika larutan NaCl terus ditambahkan, jumlah endapan AgCl akan 
+berkurang.

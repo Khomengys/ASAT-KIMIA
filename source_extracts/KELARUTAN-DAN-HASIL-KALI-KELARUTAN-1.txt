@@ -1,0 +1,1310 @@
+--- SLIDE 1 ---
+KELARUTAN DAN HASIL KALI KELARUTAN
+Febri
+Saputri
+
+--- SLIDE 2 ---
+Topik
+Materi
+
+--- SLIDE 3 ---
+Tujuan
+Pembelajaran
+
+--- SLIDE 4 ---
+A.
+Kelarutan
+dan
+hasil
+kali
+kelarutan
+Kelarutan
+(solubility)
+=
+menyatakan
+jumlah
+maksimum
+zat
+yang
+dapat
+larut
+dalam
+sejumlah
+tertentu
+pelarut
+pada
+suhu
+dan
+tekanan
+tertentu
+.
+
+--- SLIDE 5 ---
+Satuan
+Kelarutan
+Sebanyak
+16,6 mg
+Ag
+2
+CrO
+4
+dapat
+larut
+dalam
+100 mL air.
+Nyatakan
+kelarutan
+Ag
+2
+CrO
+4
+tersebut
+dalam
+mol/L (
+Ar
+O = 16, Cr = 52, Ag = 108)
+Kelarutan
+timbal
+kromat
+(PbCrO
+4
+)
+dalam
+air
+adalah
+1,34 mol/L.
+Berapa
+gram timbal
+kromat
+dapat
+larut
+dalam
+200 mL air? (
+Ar
+O = 16, Cr = 52, Pb = 206
+)
+
+--- SLIDE 6 ---
+
+--- SLIDE 7 ---
+Faktor
+yang
+mempengaruhi
+kelarutan
+A.
+Jenis
+Pelarut
+Senyawa
+polar
+akan
+mudah
+larut
+dalam
+senyawa
+polar,
+sedangkan
+senyawa
+nonpolar
+akan
+mudah
+larut
+dalam
+senyawa
+nonpolar.
+B.
+Suhu
+Zat
+padat
+Zat
+gas
+
+--- SLIDE 8 ---
+Faktor
+yang
+mempengaruhi
+kelarutan
+C.
+Tekanan
+(
+untuk
+gas)
+Kelarutan
+gas
+dalam
+cairan
+berbanding
+lurus
+dengan
+tekanan
+gas di
+atas
+larutannya
+D. Ion
+senama
+Penambahan
+ion
+senama
+ini
+akan
+menggeser
+kesetimbangan
+reaksi
+kelarutan
+,
+sehingga
+mengurangi
+jumlah
+zat
+yang
+dapat
+larut
+.
+Secara
+umum
+,
+penambahan
+ion
+senama
+dalam
+larutan
+akan
+menyebabkan
+kelarutan
+zat
+terlarut
+berkurang
+, yang
+dapat
+mengakibatkan
+pembentukan
+endapan
+E. pH
+Senyawa
+asam
+umumnya
+lebih
+larut
+dalam
+larutan
+basa
+,
+sedangkan
+senyawa
+basa
+lebih
+larut
+dalam
+larutan
+asam
+. Hal
+ini
+disebabkan
+oleh
+interaksi
+antara
+ion H⁺ dan ion OH⁻
+dalam
+larutan
+.
+Misalnya
+,
+senyawa
+hidroksida
+seperti
+Mg(OH)₂
+akan
+lebih
+larut
+dalam
+larutan
+asam
+karena
+ion H⁺
+dapat
+bereaksi
+dengan
+ion OH⁻,
+menggeser
+kesetimbangan
+reaksi
+dan
+meningkatkan
+kelarutan
+.
+
+--- SLIDE 9 ---
+Tetapan
+HasiL
+Kali
+kelarutan
+(
+Ksp
+)
+Ag
+2
+CrO
+4
+(s)
+2
+Ag
++
+(aq)
++
+Cr
+O
+4
+2-
+(aq)
+K
+sp
+= [Ag
++
+]
+2
+(aq)
+[
+Cr
+O
+4
+2-
+]
+(aq)
+
+--- SLIDE 10 ---
+Rumus
+umum
+Ksp
+Untuk
+senyawa
+ionik
+dengan
+rumus
+umum
+:
+Maka
+
+--- SLIDE 11 ---
+HUBUNGAN KELARUTAN (S) dan
+Tetapan
+HasiL
+Kali
+kelarutan
+(
+Ksp
+)
+Ag
+2
+CrO
+4
+(s)
+2
+Ag
++
+(aq)
++
+Cr
+O
+4
+2-
+(aq)
+s ~ 2s ~ s
+K
+sp
+= [Ag
++
+]
+2
+[
+Cr
+O
+4
+2-
+]
+= (2s)
+2
+(s)
+=
+4s
+3
+Ca
+3
+(PO
+4
+)
+2
+(s)
+3
+Ca
+2+
+(aq)
++ 2
+P
+O
+4
+3
+-
+(aq)
+s ~ 3s ~ 2s
+K
+sp
+= [Ca
+2+
+]
+3
+[
+P
+O
+4
+3-
+]
+2
+= (3s)
+3
+(2s)
+2
+=
+27s
+3
+4s
+2
+=
+108s
+5
+Ca
+3
+(PO
+4
+)
+2
+(s)
+Ca
+2+
+P
+O
+4
+3
+-
+
+--- SLIDE 12 ---
+
+--- SLIDE 13 ---
+Tulislah
+Persamaan
+Tetapan
+Hasil Kali
+Kelarutan
+untuk
+Senyawa
+Berikut
+PbSO
+4
+AgI
+AgCl
+PbS
+Ag
+3
+PO
+4
+CaSO
+4
+Ni
+3
+(AsO
+4
+)
+2
+Ca(OH)
+2
+CaF
+2
+Cr(OH)
+3
+Ba
+3
+(PO
+4
+)
+2
+Ag
+2
+S
+CaF
+2
+PbI
+2
+BaSO
+4
+CaCO
+3
+PbCl
+2
+Ag
+2
+Cr
+2
+O
+7
+H
+gCl
+2
+CaC
+2
+O
+4
+BaCr
+O
+4
+ZnS
+Bi
+2
+S
+3
+Ag
+2
+S
+Mg(OH)
+2
+MnCO
+3
+NiCO
+3
+CuCO
+3
+Ag
+2
+SO
+4
+FeS
+BaF
+2
+AgCN
+AuCl
+3
+Fe
+(OH)
+3
+Hg
+S
+SrS
+O
+4
+
+--- SLIDE 14 ---
+
+--- SLIDE 15 ---
+b.
+Pengaruh
+Ion
+Senama
+Terhadap
+Kelarutan
+Prinsip
+ini
+berdasarkan
+azas
+Le
+Chatelier
+:
+penambahan
+ion
+senama
+menggeser
+kesetimbangan
+ke
+arah
+pembentukan
+endapan
+.
+
+--- SLIDE 16 ---
+
+--- SLIDE 17 ---
+Contoh
+soal
+:
+Kelarutan
+Ag
+2
+CrO
+4
+dalam
+air
+murni
+yaitu
+8,43 x 10
+-5
+M pada
+suhu
+25
+o
+C.
+Tentukan
+kelarutan
+Ag
+2
+CrO
+4
+(
+K
+sp
+Ag
+2
+CrO
+4
+= 2,4 x 10
+-12
+)
+tersebut
+dalam
+:
+Larutan
+AgNO
+3
+0,1 M
+Larutan
+K
+2
+CrO
+4
+0,1 M
+Jadi,
+kelarutan
+Kelarutan
+Ag
+2
+CrO
+4
+dalam
+larutan
+AgNO
+3
+0,1 M
+adalah
+2,4 x 10
+-10
+M
+
+--- SLIDE 18 ---
+Latihan
+soal
+1.
+Diketahui
+=
+pada
+suhu
+Hitunglah
+kelarutan
+AgCl
+dalam
+:
+A. Air
+murni
+(mol/L)
+B. Air
+murni
+(g/L)
+C.
+Larutan
+NaCl 0,1 M
+2.
+Diketahui
+=
+pada
+suhu
+Hitunglah
+kelarutan
+dalam
+:
+A. Air
+murni
+(mol/L)
+B.
+Larutan
+0,01 M
+C.
+Larutan
+
+--- SLIDE 19 ---
+1.
+Diketahui
+=
+pada
+suhu
+Hitunglah
+kelarutan
+dalam
+:
+A. Air
+murni
+(mol/L)
+B.
+Larutan
+0,01 M
+C.
+Larutan
+0,02 M
+2.
+Diketahui
+=
+pada
+suhu
+Hitunglah
+kelarutan
+dalam
+:
+A. Air
+murni
+(mol/L)
+B.
+Larutan
+0,1 M
+C.
+Larutan
+pH = 10
+D.
+Larutan
+pH = 12
+
+--- SLIDE 20 ---
+Bagiamana
+ion
+senama
+memengaruhi
+kelarutan
+?
+Penambahan
+ion
+senama
+bisa
+mengurangi
+kelarutan
+suatu
+zat
+.
+Artinya
+,
+semakin
+banyak
+ion
+senama
+di
+dalam
+larutan
+(
+konsentrasi
+tinggi
+),
+zat-zat
+terlarut
+semakin
+sulit
+untuk
+larut
+.
+Jika
+demikian
+,
+pasti
+akan
+muncul
+banyak
+endapan
+.
+Aplikasi
+Efek
+Ion
+Senama
+:
+Analisis
+kualitatif
+untuk
+pemisahan
+ion-ion
+Pengendapan
+selektif
+dalam
+analisis
+kimia
+Pembuatan
+larutan
+penyangga
+Pengendalian
+kelarutan
+obat
+dalam
+farmasi
+
+--- SLIDE 21 ---
+Makna
+HASIL KALI KELARUTAN (
+ksP
+)
+
+--- SLIDE 22 ---
+
+--- SLIDE 23 ---
+Makna
+HASIL KALI KELARUTAN (
+ksP
+)
+
+--- SLIDE 24 ---
+Contoh
+soal
+:
+Memprediksi
+Pengendapan
+AgCl
+Apakah
+akan
+terbentuk
+endapan
+AgCl
+jika
+10 mL
+0,01 M
+dicampur
+dengan
+10 mL NaCl 0,01 M?
+
+--- SLIDE 25 ---
+Latihan
+soal
+Sebanyak
+50 mL
+0,01 M
+dicampur
+dengan
+50 mL
+NaF
+0,02 M.
+Apakah
+akan
+terbentuk
+endapan
+Diketahui
+Ksp
+beberapa
+senyawa
+berikut
+.
+Ksp
+Mg(OH)
+2
+= 1,8 x 10
+-11
+Ksp
+PbCl
+2
+= 2,4 x 10
+-4
+Ksp
+Ag
+2
+CrO
+4
+= 1,1 x 10
+-12
+Jika ion-ion Mg
+2+
+, Pb
+2+
+, Cl
+-
+, Ag
++
+, dan CrO
+4
+2-
+masing-masing
+dengan
+konsentrasi
+yang
+sama
+10
+-3
+M
+dicampurkan
+,
+akan
+terbentuk
+….
+Endapan
+Mg(OH)
+2
+Endapan
+PbCl
+2
+Endapan
+Ag
+2
+Cr
+2
+O
+4
+Larutan
+jernih
+PbCl
+2
+Larutan
+jenuh
+Mg(OH)
+2
+
+--- SLIDE 26 ---
+3.
+Sebanyak
+1 liter
+larutan
+yang
+mengandung
+ion
+dan
+dengan
+konsentrasi
+masing-masing
+dicampur
+dengan
+1 liter
+larutan
+.
+Dengan
+menggunakan
+perhitungan
+,
+ion mana
+sajakah
+yang
+akan
+mengendap
+?
+Diketahui
+:
+K
+sp
+​
+PbS
+= 8 ×
+;
+K
+sp
+​
+CdS
+= 8 ×
+;
+K
+sp
+​
+CuS
+= 6,3 ×
+; dan
+K
+sp
+​
+FeS
+= 6,3 ×
+.
+
+--- SLIDE 27 ---
+Contoh
+aplikasi
+(Air
+sadah
+)
+Sabun
+menyebabkan
+scum.
+Bila
+digunakan
+untuk
+mencuci
+menggunakan
+air
+sadah
+. Ion
+dan
+dalam
+air
+sadah
+bereaksi
+dengan
+molekul
+sabun
+dan
+membentuk
+endapan
+yang
+tak
+larut
+atau
+scum.
+Kadang
+kadang
+scum
+mengambang
+atau
+menempel
+di
+dinding
+ember
+sehingga
+air
+nampak
+kotor
+.
+https://water.co.id/artikel/ilmu-pengetahuan-tentang-kesadahan-air-dan-dampaknya-terhadap-rumah-anda
+
+--- SLIDE 28 ---
+
+--- SLIDE 29 ---
+Contoh
+pembentukan
+stalaktit-stalagmit
+Proses
+ini
+merupakan
+reaksi
+kimia
+bolakbalik
+(
+dapat
+mengalami
+pelarutan
+dan
+pengendapan
+kembali
+).
+Stalaktit
+tumbuh
+dari
+langit-langit
+ke
+bawah
+,
+stalagmit
+tumbuh
+dari
+lantai
+ke
+atas
+.
+Kecepatan
+pertumbuhan
+sangat
+lambat
+,
+biasanya
+milimeter
+per
+tahun
+, dan
+dipengaruhi
+oleh CO₂,
+curah
+hujan
+, pH, dan
+Ksp
+.
+
+--- SLIDE 30 ---
+Makna
+HASIL KALI KELARUTAN (
+ksP
+)
+Ksp ZnS = 1,6 x
+Ksp
+CdS
+= 8 x
+
+--- SLIDE 31 ---
+
+--- SLIDE 32 ---
+contoh
+Pemisahan ion
+dan ion
+yang
+terdapat
+secara
+bersama-sama
+dalam
+suatu
+larutan
+dapat
+dilakukan
+dengan
+mengalirkan
+gas
+ke
+dalam
+larutan
+tersebut
+,
+sehingga
+terjadi
+:
+Diketahui
+nilai
+Ksp
+ZnS = 1,6 x
+dan
+Ksp
+CdS
+= 8 x
+.
+Dengan
+mengatur
+nilai
+pH,
+konsentrasi
+ion
+sulfida
+(
+dalam
+larutan
+dapat
+diatur
+sedemikian
+rupa
+hingga
+Qsp
+ZnS <
+Ksp
+ZnS dan
+Qsp
+CdS
+>
+Ksp
+CdS
+sehingga
+ZnS
+tidak
+mengendap
+,
+sedangkan
+CdS
+mengendap
+.
+Dengan
+demikian
+,
+kedua
+ion
+tersebut
+dapat
+dipisahkan
+dari
+larutan
+melalui
+penyaringan
+.
+
+--- SLIDE 33 ---
+APLIKASI
+Dalam
+pemurnian
+air,
+pengendapan
+selektif
+digunakan
+untuk
+menyingkirkan
+ion
+logam
+berat
+dari
+air
+limbah
+
+--- SLIDE 34 ---
+Contoh
+soal
+Suatu
+larutan
+yang
+mengandung
+ion
+dan ion
+dengan
+konsentrasi
+masing-masing 0,1 M
+akan
+dipisahkan
+dengan
+menaikkan
+pH
+larutan
+(
+dengan
+menambahkan
+Berapa
+pH
+larutan
+agar
+mengendap
+sebagai
+sedangkan
+tetap
+di
+dalam
+larutan
+? (
+Diketahui
+Ksp
+=
+dan
+Ksp
+=
+
+--- SLIDE 35 ---
+Latihan
+SOAl
+1. Nilai Ksp Ca(OH)
+2
+dan Mg(OH)
+2
+adalah
+6,5 x 10
+-6
+dan 7,1 x 10
+-12
+. pH
+terbaik
+untuk
+memisahkan
+campuran
+Ca
+2+
+dan Mg
+2+
+yang
+memiliki
+konsentrasi
+masing-masing 0,1 M
+adalah
+….
+2,0
+6,0
+12,0
+13,0
+14,0
+2.
+Di
+dalam
+larutan
+terdapat
+campuran
+ion Pb
+2+
+dan ion Ni
+2+
+dengan
+konsentrasi
+masing-masing 0,01 M.
+untuk
+memisahkan
+kedua
+ion
+tersebut
+dilakukan
+penambahan
+basa
+.
+hitunglah
+pH
+larutan
+agar ion Pb
+2+
+mengendap
+sebagai
+Pb(OH)
+2
+sementara
+ion Ni
+2+
+tetap
+larut
+,
+diketahui
+Ksp
+Pb(OH)
+2
+= 1 x 10
+-18;
+Ksp
+Ni(OH)
+2
+= 1 x 10
+-14
+
+--- SLIDE 36 ---
+PETIK PELAJARAN
+Materi
+ini
+mengajarkan
+bahwa
+kesabaran
+bukan
+sekadar
+menunggu
+,
+tetapi
+kemampuan
+menenangkan
+diri
+di
+tengah
+keadaan
+yang
+tidak
+mudah
+.
+Pengendapan
+juga
+mengajarkan
+kita
+untuk
+memilah
+; mana yang
+benar-benar
+penting
+dan mana yang
+hanyalah
+debu
+masalah
+yang
+tidak
+perlu
+terus
+disimpan
+di
+hati
+.
+Dalam
+ketenangan
+,
+kita
+belajar
+melihat
+lebih
+jernih
+.
+Dalam
+jeda
+,
+kita
+belajar
+memahami
+. Dan
+dalam
+kesabaran
+,
+Tuhan
+sering
+kali
+menghadirkan
+jalan
+yang
+sebelumnya
+tidak
+terlihat
+.

@@ -1,0 +1,202 @@
+--- PAGE 1 ---
+Naskah Soal - Bank Soal
+PENILAIAN HARIAN KSP
+Mata Pelajaran: Kimia Bab: Kelarutan dan Ksp
+Jumlah Soal: 15 Pembuat: FEBRI SAPUTRI
+Dicetak: 29/05/2026 07:27
+Petunjuk:
+1. Baca setiap soal dengan teliti sebelum menjawab.
+2. Untuk pilihan ganda, pilih jawaban yang paling tepat.
+3. Untuk soal isian/essay, tulis jawaban dengan jelas.
+1. Diketahui Ksp CaF ₂ = 4 × 10 ⁻¹² . Konsentrasi ion F ⁻ dalam larutan jenuh CaF ₂ adalah
+….
+1
+poin
+A. 1 × 10 ⁻⁴ M
+B. 2 × 10 ⁻⁴ M
+C. 4 × 10 ⁻⁴ M
+D. 8 × 10 ⁻⁴ M
+E. 1 × 10 ⁻³ M
+2. Dalam industri pengolahan air, senyawa aluminium hidroksida sering
+dimanfaatkan dalam proses penjernihan air karena kemampuannya mengikat
+partikel kotoran. Namun, senyawa ini tergolong sukar larut sehingga hanya sedikit
+yang dapat larut dalam air dan mencapai keadaan setimbang.
+Suatu percobaan menunjukkan bahwa kelarutan dalam air adalah s mol/L.
+Berdasarkan data tersebut, nilai tetapan hasil kali kelarutan dari adalah
+….
+1
+poin
+A. 3s ²
+B. 4s ³
+C. 27s ⁴
+D. 108s ⁵
+E. 243s ⁵
+Al(OH) 
+3
+5/29/26, 7:27 AM Cetak Soal - PENILAIAN HARIAN KSP - CBT Teladan
+https://cbtteladan.my.id/guru/question-banks/81/print-questions 1/6
+
+--- PAGE 2 ---
+3. Diketahui Ksp AgCl = 1 × 10 ⁻¹⁰ . Massa AgCl yang larut dalam 500 mL larutan jenuh
+adalah …. (Mr AgCl = 143,5)
+1
+poin
+A. 0,72 mg
+B. 1,44 mg
+C. 2,15 mg
+D. 4,30 mg
+E. 7,20 mg
+4. Suatu laboratorium menguji kemungkinan terbentuknya endapan CaCO ₃ . Jika
+diketahui Ksp CaCO ₃ = 5 × 10 ⁻⁹ , campuran yang menghasilkan endapan adalah ….
+1
+poin
+A. 100 mL CaCl ₂ 10 ⁻⁴ M dicampur 100 mL Na ₂ CO ₃ 10 ⁻⁴ M
+B. 100 mL CaCl ₂ 10 ⁻³ M dicampur 100 mL Na ₂ CO ₃ 10 ⁻³ M
+C. 100 mL CaCl ₂ 10 ⁻⁵ M dicampur 100 mL Na ₂ CO ₃ 10 ⁻⁵ M
+D. 200 mL CaCl ₂ 10 ⁻⁶ M dicampur 200 mL Na ₂ CO ₃ 10 ⁻⁶ M
+E. 100 mL CaCl ₂ 10 ⁻⁷ M dicampur 100 mL Na ₂ CO ₃ 10 ⁻⁷ M
+5. Sebuah laboratorium lingkungan sedang meneliti metode pengolahan limbah cair
+yang mengandung beberapa ion. Untuk mengurangi pencemaran, larutan limbah
+yang masing-masing mengandung ion Mg ²⁺ , Fe ²⁺ , Zn ²⁺ , dan Cu ²⁺ dengan
+konsentrasi M ditambahkan larutan NaOH M agar terbentuk endapan hidroksida
+logam.
+Diketahui:
+Ksp Mg(OH) ₂ = 8 × 10 ⁻¹²
+Ksp Fe(OH) ₂ = 4 × 10 ⁻¹⁵
+Ksp Zn(OH) ₂ = 3 × 10 ⁻¹⁷
+Ksp Cu(OH) ₂ = 2 × 10 ⁻²⁰
+Ke dalam masing-masing larutan ion logam 10 ⁻⁴ M ditambahkan NaOH 10 ⁻³ M.
+Garam hidroksida yang mengendap adalah ….
+1
+poin
+A. Mg(OH) ₂ dan Fe(OH) ₂
+B. Fe(OH) ₂ dan Zn(OH) ₂
+C. Zn(OH) ₂ dan Cu(OH) ₂
+D. Mg(OH) ₂ dan Cu(OH) ₂
+E. Semua mengendap
+5/29/26, 7:27 AM Cetak Soal - PENILAIAN HARIAN KSP - CBT Teladan
+https://cbtteladan.my.id/guru/question-banks/81/print-questions 2/6
+
+--- PAGE 3 ---
+6. Larutan Sr(NO ₃ ) ₂ 0,10 M sebanyak 50 mL dicampur dengan 50 mL Na ₂ SO ₄ 0,10
+M.
+Diketahui Ksp SrSO ₄ = 3,2 × 10 ⁻⁷ . Pilih tiga pernyataan yang benar!
+2
+poin
+A. Konsentrasi ion Sr ²⁺ setelah pencampuran adalah 0,05 M
+B. Nilai Qsp campuran adalah 2,5 × 10 ⁻³
+C. Tidak terjadi endapan karena Qsp < Ksp
+D. Terjadi endapan SrSO ₄ karena Qsp > Ksp
+E. Terbentuk endapan putih SrSO ₄ sebanyak 9,2 gram
+7. Seorang siswa melarutkan AgCl ke dalam:
+Gelas 1: air murni
+Gelas 2: larutan NaCl 0,1 M
+Gelas 3: larutan NaCl 0,2 M
+Pilih dua pernyataan yang benar!
+2 poin
+A. Kelarutan AgCl paling besar dalam air murni
+B. Kelarutan AgCl meningkat dalam NaCl 0,2 M
+C. Penambahan Ion Cl ⁻ menurunkan kelarutan
+D. Nilai Ksp AgCl berubah dalam larutan NaCl
+E. Kelarutan AgCl dalam NaCl 0,2 M lebih besar daripada dalam NaCl 0,1 M
+8. Larutan jenuh BaSO ₄ (Ksp = 1 × 10 ⁻¹⁰ ) disiapkan. Tentukan benar atau salah dari
+pernyataan berikut!
+2
+poin
+1. Kelarutan BaSO ₄ dalam air murni adalah 1 × 10 ⁻⁵ M.
+( ) BENAR ( ) SALAH
+2. Penambahan BaCl ₂ akan memperbesar kelarutan BaSO ₄
+( ) BENAR ( ) SALAH
+3. Pengenceran dapat melarutkan sebagian endapan.
+( ) BENAR ( ) SALAH
+4. Penambahan Na ₂ SO ₄ akan memperkecil kelarutan BaSO ₄
+( ) BENAR ( ) SALAH
+5. Nilai Ksp berubah jika ditambahkan ion senama
+( ) BENAR ( ) SALAH
+5/29/26, 7:27 AM Cetak Soal - PENILAIAN HARIAN KSP - CBT Teladan
+https://cbtteladan.my.id/guru/question-banks/81/print-questions 3/6
+
+--- PAGE 4 ---
+9. Ion Zn ²⁺ dalam limbah akan diendapkan sebagai Zn(OH) ₂ .
+Diketahui:[Zn ²⁺ ] = 1 × 10 ⁻³ M
+Ksp Zn(OH) ₂ = 4 × 10 ⁻¹⁷
+Tentukan benar atau salah dari pernyataan berikut!
+2 poin
+1. Endapan mulai terbentuk saat [OH ⁻ ] mencapai 2 × 10 ⁻⁷ M.
+( ) BENAR ( ) SALAH
+2. Jika Qsp > Ksp maka belum terjadi endapan.
+( ) BENAR ( ) SALAH
+3. Penambahan ion OH ⁻ terus-menerus akan menambah jumlah endapan.
+( ) BENAR ( ) SALAH
+10. Ion karbonat (CO ₃²⁻ ) dapat diuji dengan larutan Ba(NO ₃ ) ₂ . Manakah dua tindakan
+yang benar agar endapan BaCO ₃ mulai terbentuk?
+2
+poin
+A. Mengencerkan larutan agar ion makin pekat
+B. Menambahkan Ba(NO ₃ ) ₂ hingga Qsp > Ksp
+C. Menambahkan ion senama agar kelarutan bertambah
+D. Menguapkan sebagian pelarut agar konsentrasi ion meningkat
+E. Menurunkan konsentrasi ion karbonat
+11. Diketahui:
+(1) CaF ₂ (Ksp = 4 × 10 ⁻¹¹ )
+(2) PbI ₂ (Ksp = 7 × 10 ⁻⁹ )
+(3) AgCl (Ksp = 1,8 × 10 ⁻¹⁰ )
+(4) BaSO ₄ (Ksp = 1 × 10 ⁻¹⁰ )
+Urutan kelarutan dari yang terkecil ke terbesar adalah ….
+1 poin
+A. (4), (3), (1), (2)
+B. (1), (4), (3), (2)
+C. (3), (4), (1), (2)
+D. (4), (1), (3), (2)
+E. (2), (3), (1), (4)
+5/29/26, 7:27 AM Cetak Soal - PENILAIAN HARIAN KSP - CBT Teladan
+https://cbtteladan.my.id/guru/question-banks/81/print-questions 4/6
+
+--- PAGE 5 ---
+12. Kelarutan AgBr akan menurun, kecuali jika …. 1 poin
+A. dilarutkan dalam HBr
+B. ditambah NaBr
+C. ditambah AgNO ₃
+D. diencerkan 2x semula
+E. diturunkan suhu
+13. Dalam proses pengolahan air limbah industri, ion besi(III) sering dipisahkan
+dengan cara pengendapan menggunakan larutan basa seperti NaOH. Ion besi(III)
+akan bereaksi dengan ion hidroksida membentuk endapan besi(III) hidroksida
+yang sangat sukar larut.
+Diketahui Ksp Fe(OH) ₃ = 2,7 × 10 ⁻³⁹ .
+Kelarutan Fe(OH) ₃ dalam larutan NaOH 0,01 M adalah ….
+1
+poin
+A. 2,7 × 10 ⁻³³ M
+B. 2,7 × 10 ⁻³⁵ M
+C. 1,0 × 10 ⁻³³ M
+D. 1,0 × 10 ⁻³⁵ M
+E. 2,7 × 10 ⁻⁴¹ M
+14. Kelarutan CaF ₂ pada suhu tertentu adalah 16 mg/L. Jika ke dalam 250 mL air
+ditambahkan 10 mg CaF ₂ , maka kondisi campuran adalah ….
+1
+poin
+A. seluruh zat larut membentuk larutan belum jenuh
+B. seluruh zat larut membentuk larutan jenuh
+C. 6 gram membentuk larutan jenuh dan 4 gram berupa endapan
+D. 4 gram membentuk larutan jenuh dan 6 gram berupa endapan
+E. seluruh zat mengendap
+5/29/26, 7:27 AM Cetak Soal - PENILAIAN HARIAN KSP - CBT Teladan
+https://cbtteladan.my.id/guru/question-banks/81/print-questions 5/6
+
+--- PAGE 6 ---
+15. Dalam suatu percobaan, ion Ag ⁺ direaksikan dengan beberapa zat berikut.
+Zat yang ditambahkan Hasil pengamatan
+NaNO ₃ Tidak terbentuk endapan
+NaCl Terbentuk endapan putih
+Air panas Endapan sedikit berkurang
+NH ₃ encer Endapan larut sebagian
+Kesimpulan yang tepat adalah ….
+1 poin
+A. pemanasan selalu menambah endapan
+B. ion Cl ⁻ menyebabkan terbentuknya AgCl
+C. ion nitrat menyebabkan pengendapan Ag ⁺
+D. NH ₃ meningkatkan pembentukan AgCl
+E. NaNO ₃ memperbesar kelarutan AgCl
+5/29/26, 7:27 AM Cetak Soal - PENILAIAN HARIAN KSP - CBT Teladan
+https://cbtteladan.my.id/guru/question-banks/81/print-questions 6/6
